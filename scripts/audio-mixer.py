@@ -14,7 +14,7 @@ from wfd.util import WfdError
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Mix narration, music and SFX for a project.")
-    parser.add_argument("--project", required=True)
+    parser.add_argument("--project")
     parser.add_argument("--music", help="Override the spec music bed (public/... path)")
     parser.add_argument("--no-sfx", action="store_true")
     parser.add_argument("--no-ducking", action="store_true")
@@ -41,6 +41,8 @@ def main(argv: list[str] | None = None) -> int:
         if args.analyze:
             report = analyze_audio(args.analyze)
         else:
+            if not args.project:
+                parser.error("--project is required unless --analyze or --normalize-video is used")
             project = resolve_project(args.project)
             report = mix_project(
                 project,

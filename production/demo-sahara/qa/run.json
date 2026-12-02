@@ -1,0 +1,168 @@
+{
+  "slug": "demo-sahara",
+  "started_at": "2026-12-02T17:10:39+00:00",
+  "stages": {
+    "voice": {
+      "ok": true,
+      "scenes": 9,
+      "results": [
+        {
+          "id": "01-intro",
+          "index": 1,
+          "audio": "voiceover/demo-sahara/01-intro.mp3",
+          "provider": "edge",
+          "voice": "en-US-ChristopherNeural",
+          "status": "ok",
+          "durationMs": 7320,
+          "words": 19,
+          "cache": true,
+          "warnings": []
+        },
+        {
+          "id": "02-map",
+          "index": 2,
+          "audio": "voiceover/demo-sahara/02-map.mp3",
+          "provider": "edge",
+          "voice": "en-US-ChristopherNeural",
+          "status": "ok",
+          "durationMs": 8400,
+          "words": 20,
+          "cache": true,
+          "warnings": []
+        },
+        {
+          "id": "03-fact",
+          "index": 3,
+          "audio": "voiceover/demo-sahara/03-fact.mp3",
+          "provider": "edge",
+          "voice": "en-US-ChristopherNeural",
+          "status": "ok",
+          "durationMs": 10728,
+          "words": 29,
+          "cache": true,
+          "warnings": []
+        },
+        {
+          "id": "04-timeline",
+          "index": 4,
+          "audio": "voiceover/demo-sahara/04-timeline.mp3",
+          "provider": "edge",
+          "voice": "en-US-ChristopherNeural",
+          "status": "ok",
+          "durationMs": 15096,
+          "words": 36,
+          "cache": true,
+          "warnings": []
+        },
+        {
+          "id": "05-stats",
+          "index": 5,
+          "audio": "voiceover/demo-sahara/05-stats.mp3",
+          "provider": "edge",
+          "voice": "en-US-ChristopherNeural",
+          "status": "ok",
+          "durationMs": 10848,
+          "words": 29,
+          "cache": true,
+          "warnings": []
+        },
+        {
+          "id": "06-comparison",
+          "index": 6,
+          "audio": "voiceover/demo-sahara/06-comparison.mp3",
+          "provider": "edge",
+          "voice": "en-US-ChristopherNeural",
+          "status": "ok",
+          "durationMs": 10488,
+          "words": 25,
+          "cache": true,
+          "warnings": []
+        },
+        {
+          "id": "07-ranking",
+          "index": 7,
+          "audio": "voiceover/demo-sahara/07-ranking.mp3",
+          "provider": "edge",
+          "voice": "en-US-ChristopherNeural",
+          "status": "ok",
+          "durationMs": 9816,
+          "words": 26,
+          "cache": true,
+          "warnings": []
+        },
+        {
+          "id": "08-quote",
+          "index": 8,
+          "audio": "voiceover/demo-sahara/08-quote.mp3",
+          "provider": "edge",
+          "voice": "en-US-ChristopherNeural",
+          "status": "ok",
+          "durationMs": 3648,
+          "words": 10,
+          "cache": true,
+          "warnings": []
+        },
+        {
+          "id": "09-outro",
+          "index": 9,
+          "audio": "voiceover/demo-sahara/09-outro.mp3",
+          "provider": "edge",
+          "voice": "en-US-ChristopherNeural",
+          "status": "ok",
+          "durationMs": 8136,
+          "words": 19,
+          "cache": true,
+          "warnings": []
+        }
+      ]
+    },
+    "captions": {
+      "ok": true,
+      "cues": 32,
+      "srt": "D:\\automation\\remotion\\public\\voiceover\\demo-sahara\\captions\\full.en.srt"
+    },
+    "mix": {
+      "ok": true,
+      "duration_ms": 86603,
+      "lufs": -15.94,
+      "peak_db": -1.49
+    },
+    "qa": {
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "research.claims[4]: only one source; corroborate with a second independent source",
+        "research.claims[5]: only one source; corroborate with a second independent source",
+        "claim-rainfall: single-source verified claim; corroborate it.",
+        "claim-us-area: single-source verified claim; corroborate it.",
+        "1 conflicting claim group(s); resolve before publishing"
+      ]
+    },
+    "render": {
+      "ok": true,
+      "output": "D:\\automation\\remotion\\out\\demo-sahara.mp4",
+      "loudness": {
+        "before": -20.03,
+        "after": -14.0,
+        "true_peak_db": -2.6,
+        "normalized": true
+      },
+      "errors": [],
+      "warnings": [
+        "research.claims[4]: only one source; corroborate with a second independent source",
+        "research.claims[5]: only one source; corroborate with a second independent source",
+        "claim-rainfall: single-source verified claim; corroborate it.",
+        "claim-us-area: single-source verified claim; corroborate it.",
+        "1 conflicting claim group(s); resolve before publishing"
+      ]
+    },
+    "seo": {
+      "ok": true,
+      "json": "D:\\automation\\remotion\\production\\demo-sahara\\seo.json",
+      "metadata": "D:\\automation\\remotion\\out\\demo-sahara-metadata.txt",
+      "title": "The Sahara Is Not Empty | WorldlyFactsDaily · Pipeline Demo"
+    }
+  },
+  "ok": true,
+  "finished_at": "2026-12-02T17:25:35+00:00"
+}

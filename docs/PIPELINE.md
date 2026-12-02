@@ -98,7 +98,8 @@ python scripts/video-qa.py --project silk-road --stills --ocr
 ```
 
 Fails on schema, missing assets, missing audio, clipping, duplicate images,
-caption overlap, text outside the safe area and near-black stills. Report:
+caption overlap, text outside the safe area and near-black stills. Final-video
+QA also checks loudness against the spec target (default -14 LUFS). Report:
 `production/<slug>/qa/report.json`.
 
 ## 9. Render and package
@@ -107,8 +108,16 @@ caption overlap, text outside the safe area and near-black stills. Report:
 python scripts/pipeline.py render --project silk-road --seo
 ```
 
-Renders `out/silk-road.mp4`, re-runs QA on the MP4, writes
-`out/silk-road-metadata.txt` and `production/silk-road/seo.json`.
+Renders `out/silk-road.mp4`, loudness-normalises the audio track to the spec's
+`loudnessTarget` (default -14 LUFS, true peak <= -1.5 dBTP) without re-encoding
+the video, re-runs QA on the MP4, writes `out/silk-road-metadata.txt` and
+`production/silk-road/seo.json`.
+
+Normalise an already-rendered file on its own:
+
+```bash
+python scripts/audio-mixer.py --normalize-video out/silk-road.mp4
+```
 
 Or the whole chain in one command:
 

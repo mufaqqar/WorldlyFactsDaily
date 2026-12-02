@@ -76,6 +76,13 @@ builds a preview WAV with the identical timeline for loudness and ducking checks
 On the bundled stripped ffmpeg it uses window ducking instead of
 `sidechaincompress` and records the method in `mix-report.json`.
 
+Remotion renders audio at unity, so the delivered MP4 is quieter than a published
+video should be. After every render the pipeline runs `normalize_video_audio()`:
+measure with `loudnorm`, apply a two-pass linear/dynamic pass with the video
+stream copied, then a measured gain correction so the file lands on the spec's
+`loudnessTarget` (default -14 LUFS) with true peak <= -1.5 dBTP. QA re-measures
+the final MP4 and warns if it drifts more than 2 LU from target.
+
 ## Visuals
 
 The template supports nine scene types: intro, fact, map, timeline, stats,

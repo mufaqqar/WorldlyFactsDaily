@@ -135,7 +135,8 @@ composition (`WorldlyFactsVideo`, `src/templates/documentary/`) is driven by
   `skills/` with `python scripts/sync_definitions.py`.
 - **Pipeline** — `scripts/wfd/` library with thin CLIs:
   `research.py`, `voiceover.py`, `generate-captions.py`, `audio-mixer.py`,
-  `video-qa.py`, `seo-package.py`, `pipeline.py`.
+  `video-qa.py`, `seo-package.py`, `pipeline.py`. Every render ends with
+  loudness normalisation to -14 LUFS / -1.5 dBTP, then a final-MP4 QA pass.
 - **Projects** — `production/<slug>/` holds research, script, storyboard, spec,
   asset manifest, mix and QA. Media stays in `public/`; only the final MP4 and
   metadata go to `out/`.

@@ -30,7 +30,9 @@ The cinematic template is the single `WorldlyFactsVideo` composition
 (`src/templates/documentary/`), rendered with
 `--props=production/<slug>/spec.json`. It supports vertical 1080×1920,
 landscape 1920×1080 and square, nine scene types, maps from bundled Natural
-Earth data, word-synced captions, music ducking and scene-level SFX.
+Earth data, word-synced captions, music ducking and scene-level SFX. Rendered
+MP4s are loudness-normalised to -14 LUFS (true peak <= -1.5 dBTP) and the final
+file is re-measured by QA.
 
 `production/demo-sahara/` is an end-to-end test project, not a queued video.
 
