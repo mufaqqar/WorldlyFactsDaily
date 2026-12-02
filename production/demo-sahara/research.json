@@ -1,0 +1,121 @@
+{
+  "topic": "The Sahara: a desert in motion (pipeline demo)",
+  "slug": "demo-sahara",
+  "language": "en",
+  "as_of": "2026-12-02",
+  "methodology": "Demonstration project for the WorldlyFactsDaily pipeline. Figures are rounded and attributed to the listed sources; this project is not a queued publication.",
+  "created_at": "2026-12-02T00:00:00Z",
+  "sources": [
+    {
+      "id": "wikipedia-sahara",
+      "title": "Sahara",
+      "url": "https://en.wikipedia.org/wiki/Sahara",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "britannica-sahara",
+      "title": "Sahara | Location, History, Map, Countries, Animals, & Facts",
+      "url": "https://www.britannica.com/place/Sahara",
+      "publisher": "Encyclopaedia Britannica",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "wikipedia-ahp",
+      "title": "African humid period",
+      "url": "https://en.wikipedia.org/wiki/African_humid_period",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "britannica-desert",
+      "title": "Desert | Definition, Formation, Types, & Facts",
+      "url": "https://www.britannica.com/science/desert",
+      "publisher": "Encyclopaedia Britannica",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "natural-earth",
+      "title": "Admin 0 – Countries (110m)",
+      "url": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/",
+      "publisher": "Natural Earth",
+      "accessed": "2026-12-02"
+    },
+    {
+      "id": "wikipedia-us",
+      "title": "United States",
+      "url": "https://en.wikipedia.org/wiki/United_States",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-area",
+      "text": "The Sahara covers about 9.2 million square kilometres.",
+      "status": "verified",
+      "source_ids": ["wikipedia-sahara", "britannica-sahara"],
+      "value": 9200000,
+      "unit": "km2",
+      "metric": "area",
+      "reference_date": "2026-12-02"
+    },
+    {
+      "id": "claim-largest-hot",
+      "text": "The Sahara is the largest hot desert and the third-largest desert overall, after Antarctica and the Arctic.",
+      "status": "verified",
+      "source_ids": ["wikipedia-sahara", "britannica-sahara"],
+      "reference_date": "2026-12-02"
+    },
+    {
+      "id": "claim-countries",
+      "text": "The Sahara spans eleven North African countries.",
+      "status": "verified",
+      "source_ids": ["wikipedia-sahara", "britannica-sahara"],
+      "value": 11,
+      "metric": "countries",
+      "reference_date": "2026-12-02"
+    },
+    {
+      "id": "claim-green-sahara",
+      "text": "During the African humid period, much of the Sahara was covered by grasses, trees and lakes; the wet phase ended around 5,000 years ago.",
+      "status": "verified",
+      "source_ids": ["wikipedia-ahp", "britannica-sahara"],
+      "reference_date": "2026-12-02"
+    },
+    {
+      "id": "claim-rainfall",
+      "text": "Large parts of the Sahara receive less than 25 millimetres of rain a year.",
+      "status": "verified",
+      "source_ids": ["britannica-sahara"],
+      "reference_date": "2026-12-02"
+    },
+    {
+      "id": "claim-us-area",
+      "text": "The total area of the United States is about 9.8 million square kilometres.",
+      "status": "verified",
+      "source_ids": ["wikipedia-us"],
+      "value": 9800000,
+      "unit": "km2",
+      "metric": "area",
+      "reference_date": "2026-12-02"
+    },
+    {
+      "id": "claim-desert-order",
+      "text": "The Antarctic and Arctic polar deserts are larger than the Sahara; the Arabian and Gobi deserts are substantially smaller.",
+      "status": "verified",
+      "source_ids": ["wikipedia-sahara", "britannica-desert"],
+      "reference_date": "2026-12-02"
+    }
+  ],
+  "entities": [
+    { "name": "Sahara", "type": "desert" },
+    { "name": "Antarctica", "type": "polar desert" },
+    { "name": "Arctic", "type": "polar desert" }
+  ],
+  "conflicts": [],
+  "notes": [
+    "Demo only. Not a queued WorldlyFactsDaily topic.",
+    "Map geometry: Natural Earth 110m admin 0 countries."
+  ]
+}

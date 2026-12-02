@@ -1,0 +1,35 @@
+{
+  "narrationRate": 1.32,
+  "fps": 30,
+  "durations": {
+    "01-intro": 17.808,
+    "10-chengdu-j-10c": 15.816,
+    "09-sukhoi-su-35s": 15.936,
+    "08-boeing-f-15ex": 16.728,
+    "07-eurofighter-typhoon": 15.576,
+    "06-dassault-rafale": 16.32,
+    "05-sukhoi-su-57": 15.84,
+    "04-shenyang-j-35": 17.184,
+    "03-chengdu-j-20": 15.264,
+    "02-lockheed-martin-f-22": 16.632,
+    "01-lockheed-martin-f-35": 17.208,
+    "12-outro": 8.832
+  },
+  "sceneFrames": [
+    411,
+    366,
+    369,
+    387,
+    360,
+    377,
+    366,
+    397,
+    353,
+    384,
+    398,
+    207
+  ],
+  "engines": {
+    "Google TTS": 12
+  }
+}

@@ -1,0 +1,11 @@
+1
+00:00:00,100 --> 00:00:02,688
+One desert covers almost a third of Africa
+
+2
+00:00:03,550 --> 00:00:05,700
+It is not empty and it has not always
+
+3
+00:00:05,712 --> 00:00:07,320
+been sand

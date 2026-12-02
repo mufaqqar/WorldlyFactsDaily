@@ -1,0 +1,1393 @@
+{
+  "slug": "demo-sahara",
+  "title": "The Sahara Is Not Empty",
+  "subtitle": "Nine facts that redraw the map of the world's largest hot desert",
+  "hook": "One desert covers almost a third of Africa, and it has not always been sand.",
+  "language": "en",
+  "format": "vertical",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "series": "WorldlyFactsDaily · Pipeline Demo",
+  "brand": "WORLDLY FACTS",
+  "accent": "#E8B44A",
+  "asOf": "2026-12-02",
+  "voice": {
+    "provider": "edge",
+    "voice": "en-US-ChristopherNeural",
+    "language": "en",
+    "model": null,
+    "rate": "+0%",
+    "pitch": "+0Hz",
+    "volume": "+0%",
+    "style": null,
+    "stability": null,
+    "similarity_boost": null,
+    "speaker_boost": true,
+    "instructions": null,
+    "fallbacks": [
+      "gtts"
+    ]
+  },
+  "music": "audio/music-billionaires.wav",
+  "musicVolume": 0.14,
+  "sfx": {
+    "whoosh": "audio/sfx-whoosh.wav",
+    "impact": "audio/sfx-impact.wav"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia · Sahara",
+      "url": "https://en.wikipedia.org/wiki/Sahara",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "label": "Wikipedia · African humid period",
+      "url": "https://en.wikipedia.org/wiki/African_humid_period",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "label": "Encyclopaedia Britannica · Sahara",
+      "url": "https://www.britannica.com/place/Sahara",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "label": "Natural Earth · admin boundaries",
+      "url": "https://www.naturalearthdata.com/",
+      "date": "110m, 2026"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "01-intro",
+      "type": "intro",
+      "narration": "One desert covers almost a third of Africa. It is not empty, and it has not always been sand.",
+      "heading": "The Sahara Is Not Empty",
+      "subtitle": "Nine facts that redraw the map of the world's largest hot desert",
+      "kicker": "WorldlyFactsDaily · Pipeline Demo",
+      "durationHint": 6,
+      "audio": "voiceover/demo-sahara/01-intro.mp3",
+      "captions": [
+        {
+          "text": "One",
+          "startMs": 100,
+          "endMs": 388
+        },
+        {
+          "text": "desert",
+          "startMs": 400,
+          "endMs": 762
+        },
+        {
+          "text": "covers",
+          "startMs": 775,
+          "endMs": 1162
+        },
+        {
+          "text": "almost",
+          "startMs": 1175,
+          "endMs": 1562
+        },
+        {
+          "text": "a",
+          "startMs": 1575,
+          "endMs": 1638
+        },
+        {
+          "text": "third",
+          "startMs": 1650,
+          "endMs": 1988
+        },
+        {
+          "text": "of",
+          "startMs": 2000,
+          "endMs": 2088
+        },
+        {
+          "text": "Africa",
+          "startMs": 2100,
+          "endMs": 2688
+        },
+        {
+          "text": "It",
+          "startMs": 3550,
+          "endMs": 3675
+        },
+        {
+          "text": "is",
+          "startMs": 3688,
+          "endMs": 3800
+        },
+        {
+          "text": "not",
+          "startMs": 3812,
+          "endMs": 4075
+        },
+        {
+          "text": "empty",
+          "startMs": 4088,
+          "endMs": 4488
+        },
+        {
+          "text": "and",
+          "startMs": 4688,
+          "endMs": 4825
+        },
+        {
+          "text": "it",
+          "startMs": 4838,
+          "endMs": 4900
+        },
+        {
+          "text": "has",
+          "startMs": 4912,
+          "endMs": 5075
+        },
+        {
+          "text": "not",
+          "startMs": 5088,
+          "endMs": 5338
+        },
+        {
+          "text": "always",
+          "startMs": 5350,
+          "endMs": 5700
+        },
+        {
+          "text": "been",
+          "startMs": 5712,
+          "endMs": 5888
+        },
+        {
+          "text": "sand",
+          "startMs": 5900,
+          "endMs": 7320
+        }
+      ],
+      "durationMs": 7320,
+      "narrationHash": "ecef0bb1eb89e59ca26981545d0202d8d5bb7d218bfaf233f509b74cb2c2a6d1"
+    },
+    {
+      "id": "02-map",
+      "type": "map",
+      "narration": "From the Atlantic to the Red Sea, it crosses eleven countries, with Algeria, Libya and Egypt holding the largest shares.",
+      "heading": "Eleven countries, one desert",
+      "body": "From the Atlantic coast to the Red Sea, the Sahara is a shared landscape.",
+      "kicker": "The geography",
+      "durationHint": 7,
+      "audio": "voiceover/demo-sahara/02-map.mp3",
+      "captions": [
+        {
+          "text": "From",
+          "startMs": 100,
+          "endMs": 325
+        },
+        {
+          "text": "the",
+          "startMs": 338,
+          "endMs": 425
+        },
+        {
+          "text": "Atlantic",
+          "startMs": 438,
+          "endMs": 938
+        },
+        {
+          "text": "to",
+          "startMs": 950,
+          "endMs": 1038
+        },
+        {
+          "text": "the",
+          "startMs": 1050,
+          "endMs": 1162
+        },
+        {
+          "text": "Red",
+          "startMs": 1175,
+          "endMs": 1412
+        },
+        {
+          "text": "Sea",
+          "startMs": 1425,
+          "endMs": 1800
+        },
+        {
+          "text": "it",
+          "startMs": 2075,
+          "endMs": 2200
+        },
+        {
+          "text": "crosses",
+          "startMs": 2212,
+          "endMs": 2688
+        },
+        {
+          "text": "eleven",
+          "startMs": 2700,
+          "endMs": 3100
+        },
+        {
+          "text": "countries",
+          "startMs": 3112,
+          "endMs": 3650
+        },
+        {
+          "text": "with",
+          "startMs": 3875,
+          "endMs": 4050
+        },
+        {
+          "text": "Algeria",
+          "startMs": 4062,
+          "endMs": 4688
+        },
+        {
+          "text": "Libya",
+          "startMs": 4975,
+          "endMs": 5438
+        },
+        {
+          "text": "and",
+          "startMs": 5550,
+          "endMs": 5662
+        },
+        {
+          "text": "Egypt",
+          "startMs": 5675,
+          "endMs": 6062
+        },
+        {
+          "text": "holding",
+          "startMs": 6075,
+          "endMs": 6400
+        },
+        {
+          "text": "the",
+          "startMs": 6412,
+          "endMs": 6500
+        },
+        {
+          "text": "largest",
+          "startMs": 6512,
+          "endMs": 6938
+        },
+        {
+          "text": "shares",
+          "startMs": 6950,
+          "endMs": 8400
+        }
+      ],
+      "map": {
+        "markers": [
+          {
+            "label": "Algeria",
+            "lat": 28.0,
+            "lon": 2.6,
+            "iso": "DZA"
+          },
+          {
+            "label": "Libya",
+            "lat": 26.3,
+            "lon": 17.2,
+            "iso": "LBY"
+          },
+          {
+            "label": "Egypt",
+            "lat": 26.8,
+            "lon": 30.8,
+            "iso": "EGY"
+          },
+          {
+            "label": "Mali",
+            "lat": 17.6,
+            "lon": -4.0,
+            "iso": "MLI"
+          }
+        ],
+        "caption": "Natural Earth"
+      },
+      "durationMs": 8400,
+      "narrationHash": "af00cc5c7e4f3493aeb96cdb4c21faff2b4ebdda8bd26226e735bbc51f628f12"
+    },
+    {
+      "id": "03-fact",
+      "type": "fact",
+      "narration": "At about nine point two million square kilometres, the Sahara is the largest hot desert on Earth, and the third largest of any kind, behind Antarctica and the Arctic.",
+      "heading": "The largest hot desert on Earth",
+      "body": "Only the polar deserts of Antarctica and the Arctic are larger.",
+      "kicker": "Fact 01",
+      "durationHint": 8,
+      "audio": "voiceover/demo-sahara/03-fact.mp3",
+      "captions": [
+        {
+          "text": "At",
+          "startMs": 100,
+          "endMs": 262
+        },
+        {
+          "text": "about",
+          "startMs": 275,
+          "endMs": 550
+        },
+        {
+          "text": "nine",
+          "startMs": 562,
+          "endMs": 888
+        },
+        {
+          "text": "point",
+          "startMs": 900,
+          "endMs": 1200
+        },
+        {
+          "text": "two",
+          "startMs": 1212,
+          "endMs": 1400
+        },
+        {
+          "text": "million",
+          "startMs": 1412,
+          "endMs": 1800
+        },
+        {
+          "text": "square",
+          "startMs": 1812,
+          "endMs": 2138
+        },
+        {
+          "text": "kilometres",
+          "startMs": 2150,
+          "endMs": 2862
+        },
+        {
+          "text": "the",
+          "startMs": 3075,
+          "endMs": 3188
+        },
+        {
+          "text": "Sahara",
+          "startMs": 3200,
+          "endMs": 3750
+        },
+        {
+          "text": "is",
+          "startMs": 3762,
+          "endMs": 3912
+        },
+        {
+          "text": "the",
+          "startMs": 3925,
+          "endMs": 4025
+        },
+        {
+          "text": "largest",
+          "startMs": 4038,
+          "endMs": 4475
+        },
+        {
+          "text": "hot",
+          "startMs": 4488,
+          "endMs": 4738
+        },
+        {
+          "text": "desert",
+          "startMs": 4750,
+          "endMs": 5062
+        },
+        {
+          "text": "on",
+          "startMs": 5075,
+          "endMs": 5212
+        },
+        {
+          "text": "Earth",
+          "startMs": 5225,
+          "endMs": 5562
+        },
+        {
+          "text": "and",
+          "startMs": 5862,
+          "endMs": 5975
+        },
+        {
+          "text": "the",
+          "startMs": 5988,
+          "endMs": 6088
+        },
+        {
+          "text": "third",
+          "startMs": 6100,
+          "endMs": 6412
+        },
+        {
+          "text": "largest",
+          "startMs": 6425,
+          "endMs": 6888
+        },
+        {
+          "text": "of",
+          "startMs": 6900,
+          "endMs": 6988
+        },
+        {
+          "text": "any",
+          "startMs": 7000,
+          "endMs": 7188
+        },
+        {
+          "text": "kind",
+          "startMs": 7200,
+          "endMs": 7625
+        },
+        {
+          "text": "behind",
+          "startMs": 7850,
+          "endMs": 8275
+        },
+        {
+          "text": "Antarctica",
+          "startMs": 8288,
+          "endMs": 8912
+        },
+        {
+          "text": "and",
+          "startMs": 9025,
+          "endMs": 9150
+        },
+        {
+          "text": "the",
+          "startMs": 9162,
+          "endMs": 9262
+        },
+        {
+          "text": "Arctic",
+          "startMs": 9275,
+          "endMs": 10728
+        }
+      ],
+      "stats": [
+        {
+          "label": "Area",
+          "value": "9.2M km²",
+          "detail": "Rounded"
+        },
+        {
+          "label": "Rank",
+          "value": "3rd",
+          "detail": "All deserts"
+        },
+        {
+          "label": "Type",
+          "value": "Hot",
+          "detail": "Largest"
+        }
+      ],
+      "sourceLabel": "Wikipedia · Britannica",
+      "durationMs": 10728,
+      "narrationHash": "c809f6937561a8824c560349def29907389c9802e0965dcbd3280c04308e3e10"
+    },
+    {
+      "id": "04-timeline",
+      "type": "timeline",
+      "narration": "Around fourteen and a half thousand years ago, the climate shifted. For thousands of years, grasses and lakes covered much of the Sahara. Then, about five thousand years ago, the rains failed and the sand returned.",
+      "heading": "Green Sahara, then sand",
+      "body": "The African humid period turned much of the desert green, then faded.",
+      "kicker": "The timeline",
+      "durationHint": 10,
+      "audio": "voiceover/demo-sahara/04-timeline.mp3",
+      "captions": [
+        {
+          "text": "Around",
+          "startMs": 100,
+          "endMs": 500
+        },
+        {
+          "text": "fourteen",
+          "startMs": 512,
+          "endMs": 1088
+        },
+        {
+          "text": "and",
+          "startMs": 1100,
+          "endMs": 1200
+        },
+        {
+          "text": "a",
+          "startMs": 1212,
+          "endMs": 1250
+        },
+        {
+          "text": "half",
+          "startMs": 1262,
+          "endMs": 1562
+        },
+        {
+          "text": "thousand",
+          "startMs": 1575,
+          "endMs": 1975
+        },
+        {
+          "text": "years",
+          "startMs": 1988,
+          "endMs": 2238
+        },
+        {
+          "text": "ago",
+          "startMs": 2250,
+          "endMs": 2600
+        },
+        {
+          "text": "the",
+          "startMs": 2838,
+          "endMs": 2938
+        },
+        {
+          "text": "climate",
+          "startMs": 2950,
+          "endMs": 3338
+        },
+        {
+          "text": "shifted",
+          "startMs": 3350,
+          "endMs": 3912
+        },
+        {
+          "text": "For",
+          "startMs": 4775,
+          "endMs": 4988
+        },
+        {
+          "text": "thousands",
+          "startMs": 5000,
+          "endMs": 5500
+        },
+        {
+          "text": "of",
+          "startMs": 5512,
+          "endMs": 5575
+        },
+        {
+          "text": "years",
+          "startMs": 5588,
+          "endMs": 6062
+        },
+        {
+          "text": "grasses",
+          "startMs": 6188,
+          "endMs": 6775
+        },
+        {
+          "text": "and",
+          "startMs": 6875,
+          "endMs": 6962
+        },
+        {
+          "text": "lakes",
+          "startMs": 6975,
+          "endMs": 7238
+        },
+        {
+          "text": "covered",
+          "startMs": 7250,
+          "endMs": 7562
+        },
+        {
+          "text": "much",
+          "startMs": 7575,
+          "endMs": 7838
+        },
+        {
+          "text": "of",
+          "startMs": 7850,
+          "endMs": 7950
+        },
+        {
+          "text": "the",
+          "startMs": 7962,
+          "endMs": 8038
+        },
+        {
+          "text": "Sahara",
+          "startMs": 8050,
+          "endMs": 8638
+        },
+        {
+          "text": "Then",
+          "startMs": 9500,
+          "endMs": 9900
+        },
+        {
+          "text": "about",
+          "startMs": 10075,
+          "endMs": 10362
+        },
+        {
+          "text": "five",
+          "startMs": 10375,
+          "endMs": 10725
+        },
+        {
+          "text": "thousand",
+          "startMs": 10738,
+          "endMs": 11162
+        },
+        {
+          "text": "years",
+          "startMs": 11175,
+          "endMs": 11425
+        },
+        {
+          "text": "ago",
+          "startMs": 11438,
+          "endMs": 11800
+        },
+        {
+          "text": "the",
+          "startMs": 12050,
+          "endMs": 12162
+        },
+        {
+          "text": "rains",
+          "startMs": 12175,
+          "endMs": 12588
+        },
+        {
+          "text": "failed",
+          "startMs": 12600,
+          "endMs": 13050
+        },
+        {
+          "text": "and",
+          "startMs": 13062,
+          "endMs": 13188
+        },
+        {
+          "text": "the",
+          "startMs": 13200,
+          "endMs": 13275
+        },
+        {
+          "text": "sand",
+          "startMs": 13288,
+          "endMs": 13625
+        },
+        {
+          "text": "returned",
+          "startMs": 13638,
+          "endMs": 15096
+        }
+      ],
+      "timeline": [
+        {
+          "year": "14,500 BP",
+          "title": "The wet phase begins",
+          "detail": "North Africa becomes wetter as the monsoon strengthens."
+        },
+        {
+          "year": "11,000 BP",
+          "title": "Grasslands and lakes",
+          "detail": "Much of the Sahara is covered by vegetation and water."
+        },
+        {
+          "year": "5,000 BP",
+          "title": "The rains retreat",
+          "detail": "The wet phase ends and the desert expands."
+        },
+        {
+          "year": "Today",
+          "title": "A moving edge",
+          "detail": "The Sahara remains the largest hot desert on Earth."
+        }
+      ],
+      "durationMs": 15096,
+      "narrationHash": "072ab061b3063a68aa0f517a2456b5609179e28dbccdb71529d9176ccaa49b26"
+    },
+    {
+      "id": "05-stats",
+      "type": "stats",
+      "narration": "The scale is hard to picture: an area close to the United States, rainfall under twenty-five millimetres a year, and a population density below one person per square kilometre.",
+      "heading": "The Sahara by the numbers",
+      "kicker": "By the numbers",
+      "durationHint": 8,
+      "audio": "voiceover/demo-sahara/05-stats.mp3",
+      "captions": [
+        {
+          "text": "The",
+          "startMs": 100,
+          "endMs": 238
+        },
+        {
+          "text": "scale",
+          "startMs": 250,
+          "endMs": 662
+        },
+        {
+          "text": "is",
+          "startMs": 675,
+          "endMs": 800
+        },
+        {
+          "text": "hard",
+          "startMs": 812,
+          "endMs": 1038
+        },
+        {
+          "text": "to",
+          "startMs": 1050,
+          "endMs": 1125
+        },
+        {
+          "text": "picture",
+          "startMs": 1138,
+          "endMs": 1600
+        },
+        {
+          "text": "an",
+          "startMs": 1875,
+          "endMs": 2025
+        },
+        {
+          "text": "area",
+          "startMs": 2038,
+          "endMs": 2350
+        },
+        {
+          "text": "close",
+          "startMs": 2362,
+          "endMs": 2675
+        },
+        {
+          "text": "to",
+          "startMs": 2688,
+          "endMs": 2775
+        },
+        {
+          "text": "the",
+          "startMs": 2788,
+          "endMs": 2838
+        },
+        {
+          "text": "United",
+          "startMs": 2850,
+          "endMs": 3275
+        },
+        {
+          "text": "States",
+          "startMs": 3288,
+          "endMs": 3775
+        },
+        {
+          "text": "rainfall",
+          "startMs": 4025,
+          "endMs": 4575
+        },
+        {
+          "text": "under",
+          "startMs": 4588,
+          "endMs": 4800
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 4812,
+          "endMs": 5400
+        },
+        {
+          "text": "millimetres",
+          "startMs": 5412,
+          "endMs": 5925
+        },
+        {
+          "text": "a",
+          "startMs": 5938,
+          "endMs": 5975
+        },
+        {
+          "text": "year",
+          "startMs": 5988,
+          "endMs": 6350
+        },
+        {
+          "text": "and",
+          "startMs": 6625,
+          "endMs": 6725
+        },
+        {
+          "text": "a",
+          "startMs": 6738,
+          "endMs": 6788
+        },
+        {
+          "text": "population",
+          "startMs": 6800,
+          "endMs": 7462
+        },
+        {
+          "text": "density",
+          "startMs": 7475,
+          "endMs": 7888
+        },
+        {
+          "text": "below",
+          "startMs": 7900,
+          "endMs": 8262
+        },
+        {
+          "text": "one",
+          "startMs": 8275,
+          "endMs": 8500
+        },
+        {
+          "text": "person",
+          "startMs": 8512,
+          "endMs": 8875
+        },
+        {
+          "text": "per",
+          "startMs": 8888,
+          "endMs": 9038
+        },
+        {
+          "text": "square",
+          "startMs": 9050,
+          "endMs": 9388
+        },
+        {
+          "text": "kilometre",
+          "startMs": 9400,
+          "endMs": 10848
+        }
+      ],
+      "stats": [
+        {
+          "label": "Area",
+          "value": "9.2M km²",
+          "detail": "About 31% of Africa"
+        },
+        {
+          "label": "Rainfall",
+          "value": "<25 mm",
+          "detail": "Per year in many areas"
+        },
+        {
+          "label": "Density",
+          "value": "<1 /km²",
+          "detail": "Sparsely populated"
+        },
+        {
+          "label": "Countries",
+          "value": "11",
+          "detail": "Algeria to Sudan"
+        }
+      ],
+      "durationMs": 10848,
+      "narrationHash": "ea82622eb29c274cdc7070d10a8dd7f3c6f440ecc3c86a583c1c1d78cab5613a"
+    },
+    {
+      "id": "06-comparison",
+      "type": "comparison",
+      "narration": "Put it beside the United States: nine point two million square kilometres against nine point eight. A single desert, almost the size of a superpower.",
+      "heading": "A desert the size of a superpower",
+      "kicker": "Head to head",
+      "durationHint": 7,
+      "audio": "voiceover/demo-sahara/06-comparison.mp3",
+      "captions": [
+        {
+          "text": "Put",
+          "startMs": 100,
+          "endMs": 262
+        },
+        {
+          "text": "it",
+          "startMs": 275,
+          "endMs": 375
+        },
+        {
+          "text": "beside",
+          "startMs": 388,
+          "endMs": 800
+        },
+        {
+          "text": "the",
+          "startMs": 812,
+          "endMs": 850
+        },
+        {
+          "text": "United",
+          "startMs": 862,
+          "endMs": 1275
+        },
+        {
+          "text": "States",
+          "startMs": 1288,
+          "endMs": 1788
+        },
+        {
+          "text": "nine",
+          "startMs": 2100,
+          "endMs": 2425
+        },
+        {
+          "text": "point",
+          "startMs": 2438,
+          "endMs": 2725
+        },
+        {
+          "text": "two",
+          "startMs": 2738,
+          "endMs": 2938
+        },
+        {
+          "text": "million",
+          "startMs": 2950,
+          "endMs": 3338
+        },
+        {
+          "text": "square",
+          "startMs": 3350,
+          "endMs": 3688
+        },
+        {
+          "text": "kilometres",
+          "startMs": 3700,
+          "endMs": 4288
+        },
+        {
+          "text": "against",
+          "startMs": 4300,
+          "endMs": 4675
+        },
+        {
+          "text": "nine",
+          "startMs": 4688,
+          "endMs": 4975
+        },
+        {
+          "text": "point",
+          "startMs": 4988,
+          "endMs": 5288
+        },
+        {
+          "text": "eight",
+          "startMs": 5300,
+          "endMs": 5612
+        },
+        {
+          "text": "A",
+          "startMs": 6475,
+          "endMs": 6588
+        },
+        {
+          "text": "single",
+          "startMs": 6600,
+          "endMs": 7000
+        },
+        {
+          "text": "desert",
+          "startMs": 7012,
+          "endMs": 7450
+        },
+        {
+          "text": "almost",
+          "startMs": 7688,
+          "endMs": 8088
+        },
+        {
+          "text": "the",
+          "startMs": 8100,
+          "endMs": 8200
+        },
+        {
+          "text": "size",
+          "startMs": 8212,
+          "endMs": 8625
+        },
+        {
+          "text": "of",
+          "startMs": 8638,
+          "endMs": 8688
+        },
+        {
+          "text": "a",
+          "startMs": 8700,
+          "endMs": 8775
+        },
+        {
+          "text": "superpower",
+          "startMs": 8788,
+          "endMs": 10488
+        }
+      ],
+      "comparison": {
+        "left": {
+          "label": "Sahara",
+          "value": "9.2M km²",
+          "detail": "The world's largest hot desert",
+          "ratio": 0.94
+        },
+        "right": {
+          "label": "United States",
+          "value": "9.8M km²",
+          "detail": "Total area, including Alaska and Hawaii",
+          "ratio": 1,
+          "accent": "#4AA8C4"
+        },
+        "verdict": "Rounded figures · Wikipedia"
+      },
+      "durationMs": 10488,
+      "narrationHash": "0a2acc1cef4cbae8a104dc898fca82916a1e6375b62c192e843533d0cd24e524"
+    },
+    {
+      "id": "07-ranking",
+      "type": "ranking",
+      "narration": "Only the polar deserts are larger. Antarctica and the Arctic outrank the Sahara; the Arabian and Gobi deserts are less than a third of its size.",
+      "heading": "Only the poles are larger",
+      "kicker": "The ranking",
+      "durationHint": 8,
+      "audio": "voiceover/demo-sahara/07-ranking.mp3",
+      "captions": [
+        {
+          "text": "Only",
+          "startMs": 100,
+          "endMs": 425
+        },
+        {
+          "text": "the",
+          "startMs": 438,
+          "endMs": 562
+        },
+        {
+          "text": "polar",
+          "startMs": 575,
+          "endMs": 938
+        },
+        {
+          "text": "deserts",
+          "startMs": 950,
+          "endMs": 1350
+        },
+        {
+          "text": "are",
+          "startMs": 1362,
+          "endMs": 1500
+        },
+        {
+          "text": "larger",
+          "startMs": 1512,
+          "endMs": 2075
+        },
+        {
+          "text": "Antarctica",
+          "startMs": 2938,
+          "endMs": 3625
+        },
+        {
+          "text": "and",
+          "startMs": 3638,
+          "endMs": 3738
+        },
+        {
+          "text": "the",
+          "startMs": 3750,
+          "endMs": 3850
+        },
+        {
+          "text": "Arctic",
+          "startMs": 3862,
+          "endMs": 4250
+        },
+        {
+          "text": "outrank",
+          "startMs": 4262,
+          "endMs": 4662
+        },
+        {
+          "text": "the",
+          "startMs": 4675,
+          "endMs": 4762
+        },
+        {
+          "text": "Sahara",
+          "startMs": 4775,
+          "endMs": 5288
+        },
+        {
+          "text": "the",
+          "startMs": 5600,
+          "endMs": 5675
+        },
+        {
+          "text": "Arabian",
+          "startMs": 5688,
+          "endMs": 6238
+        },
+        {
+          "text": "and",
+          "startMs": 6250,
+          "endMs": 6350
+        },
+        {
+          "text": "Gobi",
+          "startMs": 6362,
+          "endMs": 6688
+        },
+        {
+          "text": "deserts",
+          "startMs": 6700,
+          "endMs": 7112
+        },
+        {
+          "text": "are",
+          "startMs": 7125,
+          "endMs": 7262
+        },
+        {
+          "text": "less",
+          "startMs": 7275,
+          "endMs": 7538
+        },
+        {
+          "text": "than",
+          "startMs": 7550,
+          "endMs": 7688
+        },
+        {
+          "text": "a",
+          "startMs": 7700,
+          "endMs": 7750
+        },
+        {
+          "text": "third",
+          "startMs": 7762,
+          "endMs": 8100
+        },
+        {
+          "text": "of",
+          "startMs": 8112,
+          "endMs": 8188
+        },
+        {
+          "text": "its",
+          "startMs": 8200,
+          "endMs": 8362
+        },
+        {
+          "text": "size",
+          "startMs": 8375,
+          "endMs": 9816
+        }
+      ],
+      "ranking": {
+        "title": "Area · million km²",
+        "unit": "M km²",
+        "items": [
+          {
+            "rank": 1,
+            "label": "Antarctic Polar Desert",
+            "value": "14.2"
+          },
+          {
+            "rank": 2,
+            "label": "Arctic Polar Desert",
+            "value": "13.9"
+          },
+          {
+            "rank": 3,
+            "label": "Sahara",
+            "value": "9.2"
+          },
+          {
+            "rank": 4,
+            "label": "Arabian Desert",
+            "value": "2.3"
+          },
+          {
+            "rank": 5,
+            "label": "Gobi Desert",
+            "value": "1.3"
+          }
+        ]
+      },
+      "durationMs": 9816,
+      "narrationHash": "949dc3b764eb602ca63099c807f47d5e968db79bc194c7a762e69647e71f588e"
+    },
+    {
+      "id": "08-quote",
+      "type": "quote",
+      "narration": "The Sahara is the largest hot desert in the world.",
+      "heading": "The Sahara is the largest hot desert in the world.",
+      "kicker": "In one line",
+      "durationHint": 4,
+      "audio": "voiceover/demo-sahara/08-quote.mp3",
+      "captions": [
+        {
+          "text": "The",
+          "startMs": 100,
+          "endMs": 250
+        },
+        {
+          "text": "Sahara",
+          "startMs": 262,
+          "endMs": 788
+        },
+        {
+          "text": "is",
+          "startMs": 800,
+          "endMs": 938
+        },
+        {
+          "text": "the",
+          "startMs": 950,
+          "endMs": 1050
+        },
+        {
+          "text": "largest",
+          "startMs": 1062,
+          "endMs": 1500
+        },
+        {
+          "text": "hot",
+          "startMs": 1512,
+          "endMs": 1750
+        },
+        {
+          "text": "desert",
+          "startMs": 1762,
+          "endMs": 2112
+        },
+        {
+          "text": "in",
+          "startMs": 2125,
+          "endMs": 2200
+        },
+        {
+          "text": "the",
+          "startMs": 2212,
+          "endMs": 2288
+        },
+        {
+          "text": "world",
+          "startMs": 2300,
+          "endMs": 3648
+        }
+      ],
+      "quote": {
+        "text": "The Sahara is the largest hot desert in the world.",
+        "author": "WorldlyFactsDaily",
+        "role": "Summary of Wikipedia and Britannica entries"
+      },
+      "durationMs": 3648,
+      "narrationHash": "50d24014633010a54c6b580bc07af6a992998aeab9b6a3ff68f00c9894c0be76"
+    },
+    {
+      "id": "09-outro",
+      "type": "outro",
+      "narration": "The Sahara is a record of a changing planet, written in sand. Follow for one clear story, every day.",
+      "heading": "The map is still moving",
+      "body": "Follow WorldlyFactsDaily for one clear story, every day.",
+      "kicker": "The takeaway",
+      "durationHint": 6,
+      "audio": "voiceover/demo-sahara/09-outro.mp3",
+      "captions": [
+        {
+          "text": "The",
+          "startMs": 100,
+          "endMs": 250
+        },
+        {
+          "text": "Sahara",
+          "startMs": 262,
+          "endMs": 838
+        },
+        {
+          "text": "is",
+          "startMs": 850,
+          "endMs": 988
+        },
+        {
+          "text": "a",
+          "startMs": 1000,
+          "endMs": 1075
+        },
+        {
+          "text": "record",
+          "startMs": 1088,
+          "endMs": 1462
+        },
+        {
+          "text": "of",
+          "startMs": 1475,
+          "endMs": 1538
+        },
+        {
+          "text": "a",
+          "startMs": 1550,
+          "endMs": 1612
+        },
+        {
+          "text": "changing",
+          "startMs": 1625,
+          "endMs": 2075
+        },
+        {
+          "text": "planet",
+          "startMs": 2088,
+          "endMs": 2500
+        },
+        {
+          "text": "written",
+          "startMs": 2762,
+          "endMs": 3038
+        },
+        {
+          "text": "in",
+          "startMs": 3050,
+          "endMs": 3188
+        },
+        {
+          "text": "sand",
+          "startMs": 3200,
+          "endMs": 3762
+        },
+        {
+          "text": "Follow",
+          "startMs": 4625,
+          "endMs": 5075
+        },
+        {
+          "text": "for",
+          "startMs": 5088,
+          "endMs": 5275
+        },
+        {
+          "text": "one",
+          "startMs": 5288,
+          "endMs": 5538
+        },
+        {
+          "text": "clear",
+          "startMs": 5550,
+          "endMs": 5850
+        },
+        {
+          "text": "story",
+          "startMs": 5862,
+          "endMs": 6362
+        },
+        {
+          "text": "every",
+          "startMs": 6562,
+          "endMs": 6875
+        },
+        {
+          "text": "day",
+          "startMs": 6888,
+          "endMs": 8136
+        }
+      ],
+      "durationMs": 8136,
+      "narrationHash": "1c8b4ad1c3c42a1d58afba2bd8addfa6779623306952b0ee00ce40ddaf4f883d"
+    }
+  ],
+  "updated_at": "2026-12-02T16:35:05+00:00"
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "demo-sahara",
+  "language": "en",
+  "title": "The Sahara Is Not Empty | WorldlyFactsDaily · Pipeline Demo",
+  "titleAlternatives": [
+    "The Sahara Is Not Empty — WorldlyFactsDaily · Pipeline Demo",
+    "One desert covers almost a third of Africa, and it has not always…"
+  ],
+  "description": "One desert covers almost a third of Africa, and it has not always been sand.\n\nDemonstration project for the WorldlyFactsDaily pipeline. Figures are rounded and attributed to the listed sources; this project is not a queued publication.\n\nData as of: 2026-12-02.\n\nCHAPTERS:\n0:00 The Sahara Is Not Empty\n0:08 Eleven countries, one desert\n0:16 The largest hot desert on Earth\n0:27 Green Sahara, then sand\n0:43 The Sahara by the numbers\n0:54 A desert the size of a superpower\n1:04 Only the poles are larger\n1:15 The Sahara is the largest hot desert in the…\n1:18 The map is still moving\n\nSOURCES:\nWikipedia · Sahara: https://en.wikipedia.org/wiki/Sahara\nWikipedia · African humid period: https://en.wikipedia.org/wiki/African_humid_period\nEncyclopaedia Britannica · Sahara: https://www.britannica.com/place/Sahara\nNatural Earth · admin boundaries: https://www.naturalearthdata.com/\n\n#WorldlyFacts #Documentary #WorldFacts #WorldlyFactsDailyPipelineDemo #TheSaharaIsNot",
+  "chapters": [
+    {
+      "startMs": 0,
+      "time": "0:00",
+      "label": "The Sahara Is Not Empty"
+    },
+    {
+      "startMs": 7600,
+      "time": "0:08",
+      "label": "Eleven countries, one desert"
+    },
+    {
+      "startMs": 16267,
+      "time": "0:16",
+      "label": "The largest hot desert on Earth"
+    },
+    {
+      "startMs": 27267,
+      "time": "0:27",
+      "label": "Green Sahara, then sand"
+    },
+    {
+      "startMs": 42633,
+      "time": "0:43",
+      "label": "The Sahara by the numbers"
+    },
+    {
+      "startMs": 53733,
+      "time": "0:54",
+      "label": "A desert the size of a superpower"
+    },
+    {
+      "startMs": 64500,
+      "time": "1:04",
+      "label": "Only the poles are larger"
+    },
+    {
+      "startMs": 74567,
+      "time": "1:15",
+      "label": "The Sahara is the largest hot desert in the…"
+    },
+    {
+      "startMs": 78467,
+      "time": "1:18",
+      "label": "The map is still moving"
+    }
+  ],
+  "hashtags": [
+    "#WorldlyFacts",
+    "#Documentary",
+    "#WorldFacts",
+    "#WorldlyFactsDailyPipelineDemo",
+    "#TheSaharaIsNot"
+  ],
+  "keywords": [
+    "documentary",
+    "world facts",
+    "explainer",
+    "ranking",
+    "educational video",
+    "sahara",
+    "desert",
+    "hot",
+    "largest",
+    "empty",
+    "map",
+    "not",
+    "antarctica",
+    "arctic",
+    "countries",
+    "earth",
+    "eleven",
+    "facts",
+    "green",
+    "larger",
+    "moving",
+    "nine",
+    "numbers",
+    "one",
+    "only",
+    "poles",
+    "redraw",
+    "sand",
+    "size",
+    "still"
+  ],
+  "thumbnail": {
+    "headline": "The Sahara Is Not Empty",
+    "subline": "The facts behind the ranking",
+    "visual": "Map + one hero archive image; left-weighted subject, right side for text.",
+    "prompt": "Editorial documentary thumbnail, dramatic side-lit archival map with one illuminated country, bold condensed headline, obsidian background, amber rim light, subtle film grain, high contrast, no logos, no real-person likeness, 16:9 safe area."
+  },
+  "asOf": "2026-12-02",
+  "sources": [
+    {
+      "label": "Wikipedia · Sahara",
+      "url": "https://en.wikipedia.org/wiki/Sahara",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "label": "Wikipedia · African humid period",
+      "url": "https://en.wikipedia.org/wiki/African_humid_period",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "label": "Encyclopaedia Britannica · Sahara",
+      "url": "https://www.britannica.com/place/Sahara",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "label": "Natural Earth · admin boundaries",
+      "url": "https://www.naturalearthdata.com/",
+      "date": "110m, 2026"
+    }
+  ],
+  "category": "Education",
+  "madeForKids": false
+}

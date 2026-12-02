@@ -120,7 +120,41 @@ No standalone JS render scripts exist; npm `build:*` scripts wrap the CLI.
 
 ---
 
-## 5. Video queue — `todo.md`
+## 5. WorldlyFactsDaily studio layer
+
+Added on top of the per-topic workflow; it does not replace it. One generic
+composition (`WorldlyFactsVideo`, `src/templates/documentary/`) is driven by
+`--props=production/<slug>/spec.json`. See `docs/ARCHITECTURE.md`,
+`docs/PIPELINE.md` and `production/README.md`.
+
+- **Agents** — ten roles in `.opencode/agents/` (orchestrator, research,
+  fact-checker, scriptwriter, voice-director, visual-researcher, motion-designer,
+  audio-engineer, video-qa, seo-specialist). The orchestrator is the delivery
+  owner; it does not change the session default agent.
+- **Skills** — eight production skills in `.opencode/skills/`, mirrored to
+  `skills/` with `python scripts/sync_definitions.py`.
+- **Pipeline** — `scripts/wfd/` library with thin CLIs:
+  `research.py`, `voiceover.py`, `generate-captions.py`, `audio-mixer.py`,
+  `video-qa.py`, `seo-package.py`, `pipeline.py`.
+- **Projects** — `production/<slug>/` holds research, script, storyboard, spec,
+  asset manifest, mix and QA. Media stays in `public/`; only the final MP4 and
+  metadata go to `out/`.
+- **Demo** — `production/demo-sahara/` is a pipeline test, not a queued topic.
+
+Quick start:
+
+```bash
+python scripts/pipeline.py new --topic "<topic>" --project <slug>
+python scripts/pipeline.py all --project <slug> --stills --ocr
+python scripts/pipeline.py status --project <slug>
+python scripts/test_pipeline.py
+```
+
+The go-ahead rule in §1 still applies: no new topic video until the user says
+"go ahead". To switch to the studio's delivery owner, select the `orchestrator`
+agent explicitly; the default `build` agent is unchanged.
+
+## 6. Video queue — `todo.md`
 
 `todo.md` at the repo root is the authoritative list of requested topics,
 grouped by theme with a `PENDING` / `REVIEW` / `DONE` status for each item.

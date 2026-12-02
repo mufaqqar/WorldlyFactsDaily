@@ -1,0 +1,65 @@
+{
+  "slug": "demo-sahara",
+  "topic": "The Sahara: a desert in motion (pipeline demo)",
+  "language": "en",
+  "title": "The Sahara Is Not Empty",
+  "hook": "One desert covers almost a third of Africa, and it has not always been sand.",
+  "methodology": "A source-backed explainer using rounded figures from Wikipedia and Encyclopaedia Britannica.",
+  "as_of": "2026-12-02",
+  "scenes": [
+    {
+      "id": "01-intro",
+      "type": "intro",
+      "narration": "One desert covers almost a third of Africa. It is not empty, and it has not always been sand.",
+      "heading": "The Sahara Is Not Empty"
+    },
+    {
+      "id": "02-map",
+      "type": "map",
+      "narration": "From the Atlantic to the Red Sea, it crosses eleven countries, with Algeria, Libya and Egypt holding the largest shares.",
+      "heading": "Eleven countries, one desert"
+    },
+    {
+      "id": "03-fact",
+      "type": "fact",
+      "narration": "At about nine point two million square kilometres, the Sahara is the largest hot desert on Earth, and the third largest of any kind, behind Antarctica and the Arctic.",
+      "heading": "The largest hot desert on Earth"
+    },
+    {
+      "id": "04-timeline",
+      "type": "timeline",
+      "narration": "Around fourteen and a half thousand years ago, the climate shifted. For thousands of years, grasses and lakes covered much of the Sahara. Then, about five thousand years ago, the rains failed and the sand returned.",
+      "heading": "Green Sahara, then sand"
+    },
+    {
+      "id": "05-stats",
+      "type": "stats",
+      "narration": "The scale is hard to picture: an area close to the United States, rainfall under twenty-five millimetres a year, and a population density below one person per square kilometre.",
+      "heading": "The Sahara by the numbers"
+    },
+    {
+      "id": "06-comparison",
+      "type": "comparison",
+      "narration": "Put it beside the United States: nine point two million square kilometres against nine point eight. A single desert, almost the size of a superpower.",
+      "heading": "A desert the size of a superpower"
+    },
+    {
+      "id": "07-ranking",
+      "type": "ranking",
+      "narration": "Only the polar deserts are larger. Antarctica and the Arctic outrank the Sahara; the Arabian and Gobi deserts are less than a third of its size.",
+      "heading": "Only the poles are larger"
+    },
+    {
+      "id": "08-quote",
+      "type": "quote",
+      "narration": "The Sahara is the largest hot desert in the world.",
+      "heading": "The Sahara is the largest hot desert in the world."
+    },
+    {
+      "id": "09-outro",
+      "type": "outro",
+      "narration": "The Sahara is a record of a changing planet, written in sand. Follow for one clear story, every day.",
+      "heading": "The map is still moving"
+    }
+  ]
+}

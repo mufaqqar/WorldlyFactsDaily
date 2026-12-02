@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "scenes": [
+    {
+      "id": "01-intro",
+      "cues": 3,
+      "words": 19,
+      "estimated": false
+    },
+    {
+      "id": "02-map",
+      "cues": 4,
+      "words": 20,
+      "estimated": false
+    },
+    {
+      "id": "03-fact",
+      "cues": 5,
+      "words": 29,
+      "estimated": false
+    },
+    {
+      "id": "04-timeline",
+      "cues": 6,
+      "words": 36,
+      "estimated": false
+    },
+    {
+      "id": "05-stats",
+      "cues": 5,
+      "words": 29,
+      "estimated": false
+    },
+    {
+      "id": "06-comparison",
+      "cues": 4,
+      "words": 25,
+      "estimated": false
+    },
+    {
+      "id": "07-ranking",
+      "cues": 4,
+      "words": 26,
+      "estimated": false
+    },
+    {
+      "id": "08-quote",
+      "cues": 2,
+      "words": 10,
+      "estimated": false
+    },
+    {
+      "id": "09-outro",
+      "cues": 3,
+      "words": 19,
+      "estimated": false
+    }
+  ],
+  "full": {
+    "cues": 32,
+    "words": 213,
+    "srt": "D:\\automation\\remotion\\public\\voiceover\\demo-sahara\\captions\\full.en.srt",
+    "vtt": "D:\\automation\\remotion\\public\\voiceover\\demo-sahara\\captions\\full.en.vtt"
+  }
+}

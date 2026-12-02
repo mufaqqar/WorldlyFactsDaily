@@ -1,0 +1,296 @@
+{
+  "language": "en",
+  "durationMs": 9816,
+  "words": [
+    {
+      "text": "Only",
+      "startMs": 100,
+      "endMs": 425
+    },
+    {
+      "text": "the",
+      "startMs": 438,
+      "endMs": 562
+    },
+    {
+      "text": "polar",
+      "startMs": 575,
+      "endMs": 938
+    },
+    {
+      "text": "deserts",
+      "startMs": 950,
+      "endMs": 1350
+    },
+    {
+      "text": "are",
+      "startMs": 1362,
+      "endMs": 1500
+    },
+    {
+      "text": "larger",
+      "startMs": 1512,
+      "endMs": 2075
+    },
+    {
+      "text": "Antarctica",
+      "startMs": 2938,
+      "endMs": 3625
+    },
+    {
+      "text": "and",
+      "startMs": 3638,
+      "endMs": 3738
+    },
+    {
+      "text": "the",
+      "startMs": 3750,
+      "endMs": 3850
+    },
+    {
+      "text": "Arctic",
+      "startMs": 3862,
+      "endMs": 4250
+    },
+    {
+      "text": "outrank",
+      "startMs": 4262,
+      "endMs": 4662
+    },
+    {
+      "text": "the",
+      "startMs": 4675,
+      "endMs": 4762
+    },
+    {
+      "text": "Sahara",
+      "startMs": 4775,
+      "endMs": 5288
+    },
+    {
+      "text": "the",
+      "startMs": 5600,
+      "endMs": 5675
+    },
+    {
+      "text": "Arabian",
+      "startMs": 5688,
+      "endMs": 6238
+    },
+    {
+      "text": "and",
+      "startMs": 6250,
+      "endMs": 6350
+    },
+    {
+      "text": "Gobi",
+      "startMs": 6362,
+      "endMs": 6688
+    },
+    {
+      "text": "deserts",
+      "startMs": 6700,
+      "endMs": 7112
+    },
+    {
+      "text": "are",
+      "startMs": 7125,
+      "endMs": 7262
+    },
+    {
+      "text": "less",
+      "startMs": 7275,
+      "endMs": 7538
+    },
+    {
+      "text": "than",
+      "startMs": 7550,
+      "endMs": 7688
+    },
+    {
+      "text": "a",
+      "startMs": 7700,
+      "endMs": 7750
+    },
+    {
+      "text": "third",
+      "startMs": 7762,
+      "endMs": 8100
+    },
+    {
+      "text": "of",
+      "startMs": 8112,
+      "endMs": 8188
+    },
+    {
+      "text": "its",
+      "startMs": 8200,
+      "endMs": 8362
+    },
+    {
+      "text": "size",
+      "startMs": 8375,
+      "endMs": 9816
+    }
+  ],
+  "cues": [
+    {
+      "text": "Only the polar deserts are larger",
+      "startMs": 100,
+      "endMs": 2075,
+      "words": [
+        {
+          "text": "Only",
+          "startMs": 100,
+          "endMs": 425
+        },
+        {
+          "text": "the",
+          "startMs": 438,
+          "endMs": 562
+        },
+        {
+          "text": "polar",
+          "startMs": 575,
+          "endMs": 938
+        },
+        {
+          "text": "deserts",
+          "startMs": 950,
+          "endMs": 1350
+        },
+        {
+          "text": "are",
+          "startMs": 1362,
+          "endMs": 1500
+        },
+        {
+          "text": "larger",
+          "startMs": 1512,
+          "endMs": 2075
+        }
+      ]
+    },
+    {
+      "text": "Antarctica and the Arctic outrank the",
+      "startMs": 2938,
+      "endMs": 4762,
+      "words": [
+        {
+          "text": "Antarctica",
+          "startMs": 2938,
+          "endMs": 3625
+        },
+        {
+          "text": "and",
+          "startMs": 3638,
+          "endMs": 3738
+        },
+        {
+          "text": "the",
+          "startMs": 3750,
+          "endMs": 3850
+        },
+        {
+          "text": "Arctic",
+          "startMs": 3862,
+          "endMs": 4250
+        },
+        {
+          "text": "outrank",
+          "startMs": 4262,
+          "endMs": 4662
+        },
+        {
+          "text": "the",
+          "startMs": 4675,
+          "endMs": 4762
+        }
+      ]
+    },
+    {
+      "text": "Sahara the Arabian and Gobi deserts are",
+      "startMs": 4775,
+      "endMs": 7262,
+      "words": [
+        {
+          "text": "Sahara",
+          "startMs": 4775,
+          "endMs": 5288
+        },
+        {
+          "text": "the",
+          "startMs": 5600,
+          "endMs": 5675
+        },
+        {
+          "text": "Arabian",
+          "startMs": 5688,
+          "endMs": 6238
+        },
+        {
+          "text": "and",
+          "startMs": 6250,
+          "endMs": 6350
+        },
+        {
+          "text": "Gobi",
+          "startMs": 6362,
+          "endMs": 6688
+        },
+        {
+          "text": "deserts",
+          "startMs": 6700,
+          "endMs": 7112
+        },
+        {
+          "text": "are",
+          "startMs": 7125,
+          "endMs": 7262
+        }
+      ]
+    },
+    {
+      "text": "less than a third of its size",
+      "startMs": 7275,
+      "endMs": 9816,
+      "words": [
+        {
+          "text": "less",
+          "startMs": 7275,
+          "endMs": 7538
+        },
+        {
+          "text": "than",
+          "startMs": 7550,
+          "endMs": 7688
+        },
+        {
+          "text": "a",
+          "startMs": 7700,
+          "endMs": 7750
+        },
+        {
+          "text": "third",
+          "startMs": 7762,
+          "endMs": 8100
+        },
+        {
+          "text": "of",
+          "startMs": 8112,
+          "endMs": 8188
+        },
+        {
+          "text": "its",
+          "startMs": 8200,
+          "endMs": 8362
+        },
+        {
+          "text": "size",
+          "startMs": 8375,
+          "endMs": 9816
+        }
+      ]
+    }
+  ]
+}

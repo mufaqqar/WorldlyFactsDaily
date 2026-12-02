@@ -1,11 +1,18 @@
 node_modules/
 out/
 .remotion/
+.cache/
 *.log
 .DS_Store
-public/
-src/
 
+# Secrets — never commit. Keep the template only.
+.env
+.env.*
+!.env.example
+!.env.sample
 
-
-
+# Transient render/QA output
+production/**/qa/frames/
+production/**/qa/stills/
+public/**/tmp/
+src/**/tmp/

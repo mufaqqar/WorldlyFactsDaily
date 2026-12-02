@@ -1,0 +1,286 @@
+{
+  "language": "en",
+  "durationMs": 10488,
+  "words": [
+    {
+      "text": "Put",
+      "startMs": 100,
+      "endMs": 262
+    },
+    {
+      "text": "it",
+      "startMs": 275,
+      "endMs": 375
+    },
+    {
+      "text": "beside",
+      "startMs": 388,
+      "endMs": 800
+    },
+    {
+      "text": "the",
+      "startMs": 812,
+      "endMs": 850
+    },
+    {
+      "text": "United",
+      "startMs": 862,
+      "endMs": 1275
+    },
+    {
+      "text": "States",
+      "startMs": 1288,
+      "endMs": 1788
+    },
+    {
+      "text": "nine",
+      "startMs": 2100,
+      "endMs": 2425
+    },
+    {
+      "text": "point",
+      "startMs": 2438,
+      "endMs": 2725
+    },
+    {
+      "text": "two",
+      "startMs": 2738,
+      "endMs": 2938
+    },
+    {
+      "text": "million",
+      "startMs": 2950,
+      "endMs": 3338
+    },
+    {
+      "text": "square",
+      "startMs": 3350,
+      "endMs": 3688
+    },
+    {
+      "text": "kilometres",
+      "startMs": 3700,
+      "endMs": 4288
+    },
+    {
+      "text": "against",
+      "startMs": 4300,
+      "endMs": 4675
+    },
+    {
+      "text": "nine",
+      "startMs": 4688,
+      "endMs": 4975
+    },
+    {
+      "text": "point",
+      "startMs": 4988,
+      "endMs": 5288
+    },
+    {
+      "text": "eight",
+      "startMs": 5300,
+      "endMs": 5612
+    },
+    {
+      "text": "A",
+      "startMs": 6475,
+      "endMs": 6588
+    },
+    {
+      "text": "single",
+      "startMs": 6600,
+      "endMs": 7000
+    },
+    {
+      "text": "desert",
+      "startMs": 7012,
+      "endMs": 7450
+    },
+    {
+      "text": "almost",
+      "startMs": 7688,
+      "endMs": 8088
+    },
+    {
+      "text": "the",
+      "startMs": 8100,
+      "endMs": 8200
+    },
+    {
+      "text": "size",
+      "startMs": 8212,
+      "endMs": 8625
+    },
+    {
+      "text": "of",
+      "startMs": 8638,
+      "endMs": 8688
+    },
+    {
+      "text": "a",
+      "startMs": 8700,
+      "endMs": 8775
+    },
+    {
+      "text": "superpower",
+      "startMs": 8788,
+      "endMs": 10488
+    }
+  ],
+  "cues": [
+    {
+      "text": "Put it beside the United States nine point",
+      "startMs": 100,
+      "endMs": 2725,
+      "words": [
+        {
+          "text": "Put",
+          "startMs": 100,
+          "endMs": 262
+        },
+        {
+          "text": "it",
+          "startMs": 275,
+          "endMs": 375
+        },
+        {
+          "text": "beside",
+          "startMs": 388,
+          "endMs": 800
+        },
+        {
+          "text": "the",
+          "startMs": 812,
+          "endMs": 850
+        },
+        {
+          "text": "United",
+          "startMs": 862,
+          "endMs": 1275
+        },
+        {
+          "text": "States",
+          "startMs": 1288,
+          "endMs": 1788
+        },
+        {
+          "text": "nine",
+          "startMs": 2100,
+          "endMs": 2425
+        },
+        {
+          "text": "point",
+          "startMs": 2438,
+          "endMs": 2725
+        }
+      ]
+    },
+    {
+      "text": "two million square kilometres against nine",
+      "startMs": 2738,
+      "endMs": 4975,
+      "words": [
+        {
+          "text": "two",
+          "startMs": 2738,
+          "endMs": 2938
+        },
+        {
+          "text": "million",
+          "startMs": 2950,
+          "endMs": 3338
+        },
+        {
+          "text": "square",
+          "startMs": 3350,
+          "endMs": 3688
+        },
+        {
+          "text": "kilometres",
+          "startMs": 3700,
+          "endMs": 4288
+        },
+        {
+          "text": "against",
+          "startMs": 4300,
+          "endMs": 4675
+        },
+        {
+          "text": "nine",
+          "startMs": 4688,
+          "endMs": 4975
+        }
+      ]
+    },
+    {
+      "text": "point eight A single desert almost",
+      "startMs": 4988,
+      "endMs": 8088,
+      "words": [
+        {
+          "text": "point",
+          "startMs": 4988,
+          "endMs": 5288
+        },
+        {
+          "text": "eight",
+          "startMs": 5300,
+          "endMs": 5612
+        },
+        {
+          "text": "A",
+          "startMs": 6475,
+          "endMs": 6588
+        },
+        {
+          "text": "single",
+          "startMs": 6600,
+          "endMs": 7000
+        },
+        {
+          "text": "desert",
+          "startMs": 7012,
+          "endMs": 7450
+        },
+        {
+          "text": "almost",
+          "startMs": 7688,
+          "endMs": 8088
+        }
+      ]
+    },
+    {
+      "text": "the size of a superpower",
+      "startMs": 8100,
+      "endMs": 10488,
+      "words": [
+        {
+          "text": "the",
+          "startMs": 8100,
+          "endMs": 8200
+        },
+        {
+          "text": "size",
+          "startMs": 8212,
+          "endMs": 8625
+        },
+        {
+          "text": "of",
+          "startMs": 8638,
+          "endMs": 8688
+        },
+        {
+          "text": "a",
+          "startMs": 8700,
+          "endMs": 8775
+        },
+        {
+          "text": "superpower",
+          "startMs": 8788,
+          "endMs": 10488
+        }
+      ]
+    }
+  ]
+}

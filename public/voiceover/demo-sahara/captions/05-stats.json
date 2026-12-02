@@ -1,0 +1,333 @@
+{
+  "language": "en",
+  "durationMs": 10848,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 238
+    },
+    {
+      "text": "scale",
+      "startMs": 250,
+      "endMs": 662
+    },
+    {
+      "text": "is",
+      "startMs": 675,
+      "endMs": 800
+    },
+    {
+      "text": "hard",
+      "startMs": 812,
+      "endMs": 1038
+    },
+    {
+      "text": "to",
+      "startMs": 1050,
+      "endMs": 1125
+    },
+    {
+      "text": "picture",
+      "startMs": 1138,
+      "endMs": 1600
+    },
+    {
+      "text": "an",
+      "startMs": 1875,
+      "endMs": 2025
+    },
+    {
+      "text": "area",
+      "startMs": 2038,
+      "endMs": 2350
+    },
+    {
+      "text": "close",
+      "startMs": 2362,
+      "endMs": 2675
+    },
+    {
+      "text": "to",
+      "startMs": 2688,
+      "endMs": 2775
+    },
+    {
+      "text": "the",
+      "startMs": 2788,
+      "endMs": 2838
+    },
+    {
+      "text": "United",
+      "startMs": 2850,
+      "endMs": 3275
+    },
+    {
+      "text": "States",
+      "startMs": 3288,
+      "endMs": 3775
+    },
+    {
+      "text": "rainfall",
+      "startMs": 4025,
+      "endMs": 4575
+    },
+    {
+      "text": "under",
+      "startMs": 4588,
+      "endMs": 4800
+    },
+    {
+      "text": "twenty-five",
+      "startMs": 4812,
+      "endMs": 5400
+    },
+    {
+      "text": "millimetres",
+      "startMs": 5412,
+      "endMs": 5925
+    },
+    {
+      "text": "a",
+      "startMs": 5938,
+      "endMs": 5975
+    },
+    {
+      "text": "year",
+      "startMs": 5988,
+      "endMs": 6350
+    },
+    {
+      "text": "and",
+      "startMs": 6625,
+      "endMs": 6725
+    },
+    {
+      "text": "a",
+      "startMs": 6738,
+      "endMs": 6788
+    },
+    {
+      "text": "population",
+      "startMs": 6800,
+      "endMs": 7462
+    },
+    {
+      "text": "density",
+      "startMs": 7475,
+      "endMs": 7888
+    },
+    {
+      "text": "below",
+      "startMs": 7900,
+      "endMs": 8262
+    },
+    {
+      "text": "one",
+      "startMs": 8275,
+      "endMs": 8500
+    },
+    {
+      "text": "person",
+      "startMs": 8512,
+      "endMs": 8875
+    },
+    {
+      "text": "per",
+      "startMs": 8888,
+      "endMs": 9038
+    },
+    {
+      "text": "square",
+      "startMs": 9050,
+      "endMs": 9388
+    },
+    {
+      "text": "kilometre",
+      "startMs": 9400,
+      "endMs": 10848
+    }
+  ],
+  "cues": [
+    {
+      "text": "The scale is hard to picture an area close",
+      "startMs": 100,
+      "endMs": 2675,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 100,
+          "endMs": 238
+        },
+        {
+          "text": "scale",
+          "startMs": 250,
+          "endMs": 662
+        },
+        {
+          "text": "is",
+          "startMs": 675,
+          "endMs": 800
+        },
+        {
+          "text": "hard",
+          "startMs": 812,
+          "endMs": 1038
+        },
+        {
+          "text": "to",
+          "startMs": 1050,
+          "endMs": 1125
+        },
+        {
+          "text": "picture",
+          "startMs": 1138,
+          "endMs": 1600
+        },
+        {
+          "text": "an",
+          "startMs": 1875,
+          "endMs": 2025
+        },
+        {
+          "text": "area",
+          "startMs": 2038,
+          "endMs": 2350
+        },
+        {
+          "text": "close",
+          "startMs": 2362,
+          "endMs": 2675
+        }
+      ]
+    },
+    {
+      "text": "to the United States rainfall under",
+      "startMs": 2688,
+      "endMs": 4800,
+      "words": [
+        {
+          "text": "to",
+          "startMs": 2688,
+          "endMs": 2775
+        },
+        {
+          "text": "the",
+          "startMs": 2788,
+          "endMs": 2838
+        },
+        {
+          "text": "United",
+          "startMs": 2850,
+          "endMs": 3275
+        },
+        {
+          "text": "States",
+          "startMs": 3288,
+          "endMs": 3775
+        },
+        {
+          "text": "rainfall",
+          "startMs": 4025,
+          "endMs": 4575
+        },
+        {
+          "text": "under",
+          "startMs": 4588,
+          "endMs": 4800
+        }
+      ]
+    },
+    {
+      "text": "twenty-five millimetres a year and a",
+      "startMs": 4812,
+      "endMs": 6788,
+      "words": [
+        {
+          "text": "twenty-five",
+          "startMs": 4812,
+          "endMs": 5400
+        },
+        {
+          "text": "millimetres",
+          "startMs": 5412,
+          "endMs": 5925
+        },
+        {
+          "text": "a",
+          "startMs": 5938,
+          "endMs": 5975
+        },
+        {
+          "text": "year",
+          "startMs": 5988,
+          "endMs": 6350
+        },
+        {
+          "text": "and",
+          "startMs": 6625,
+          "endMs": 6725
+        },
+        {
+          "text": "a",
+          "startMs": 6738,
+          "endMs": 6788
+        }
+      ]
+    },
+    {
+      "text": "population density below one person per",
+      "startMs": 6800,
+      "endMs": 9038,
+      "words": [
+        {
+          "text": "population",
+          "startMs": 6800,
+          "endMs": 7462
+        },
+        {
+          "text": "density",
+          "startMs": 7475,
+          "endMs": 7888
+        },
+        {
+          "text": "below",
+          "startMs": 7900,
+          "endMs": 8262
+        },
+        {
+          "text": "one",
+          "startMs": 8275,
+          "endMs": 8500
+        },
+        {
+          "text": "person",
+          "startMs": 8512,
+          "endMs": 8875
+        },
+        {
+          "text": "per",
+          "startMs": 8888,
+          "endMs": 9038
+        }
+      ]
+    },
+    {
+      "text": "square kilometre",
+      "startMs": 9050,
+      "endMs": 10848,
+      "words": [
+        {
+          "text": "square",
+          "startMs": 9050,
+          "endMs": 9388
+        },
+        {
+          "text": "kilometre",
+          "startMs": 9400,
+          "endMs": 10848
+        }
+      ]
+    }
+  ]
+}

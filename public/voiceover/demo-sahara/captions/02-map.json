@@ -1,0 +1,236 @@
+{
+  "language": "en",
+  "durationMs": 8400,
+  "words": [
+    {
+      "text": "From",
+      "startMs": 100,
+      "endMs": 325
+    },
+    {
+      "text": "the",
+      "startMs": 338,
+      "endMs": 425
+    },
+    {
+      "text": "Atlantic",
+      "startMs": 438,
+      "endMs": 938
+    },
+    {
+      "text": "to",
+      "startMs": 950,
+      "endMs": 1038
+    },
+    {
+      "text": "the",
+      "startMs": 1050,
+      "endMs": 1162
+    },
+    {
+      "text": "Red",
+      "startMs": 1175,
+      "endMs": 1412
+    },
+    {
+      "text": "Sea",
+      "startMs": 1425,
+      "endMs": 1800
+    },
+    {
+      "text": "it",
+      "startMs": 2075,
+      "endMs": 2200
+    },
+    {
+      "text": "crosses",
+      "startMs": 2212,
+      "endMs": 2688
+    },
+    {
+      "text": "eleven",
+      "startMs": 2700,
+      "endMs": 3100
+    },
+    {
+      "text": "countries",
+      "startMs": 3112,
+      "endMs": 3650
+    },
+    {
+      "text": "with",
+      "startMs": 3875,
+      "endMs": 4050
+    },
+    {
+      "text": "Algeria",
+      "startMs": 4062,
+      "endMs": 4688
+    },
+    {
+      "text": "Libya",
+      "startMs": 4975,
+      "endMs": 5438
+    },
+    {
+      "text": "and",
+      "startMs": 5550,
+      "endMs": 5662
+    },
+    {
+      "text": "Egypt",
+      "startMs": 5675,
+      "endMs": 6062
+    },
+    {
+      "text": "holding",
+      "startMs": 6075,
+      "endMs": 6400
+    },
+    {
+      "text": "the",
+      "startMs": 6412,
+      "endMs": 6500
+    },
+    {
+      "text": "largest",
+      "startMs": 6512,
+      "endMs": 6938
+    },
+    {
+      "text": "shares",
+      "startMs": 6950,
+      "endMs": 8400
+    }
+  ],
+  "cues": [
+    {
+      "text": "From the Atlantic to the Red Sea it",
+      "startMs": 100,
+      "endMs": 2200,
+      "words": [
+        {
+          "text": "From",
+          "startMs": 100,
+          "endMs": 325
+        },
+        {
+          "text": "the",
+          "startMs": 338,
+          "endMs": 425
+        },
+        {
+          "text": "Atlantic",
+          "startMs": 438,
+          "endMs": 938
+        },
+        {
+          "text": "to",
+          "startMs": 950,
+          "endMs": 1038
+        },
+        {
+          "text": "the",
+          "startMs": 1050,
+          "endMs": 1162
+        },
+        {
+          "text": "Red",
+          "startMs": 1175,
+          "endMs": 1412
+        },
+        {
+          "text": "Sea",
+          "startMs": 1425,
+          "endMs": 1800
+        },
+        {
+          "text": "it",
+          "startMs": 2075,
+          "endMs": 2200
+        }
+      ]
+    },
+    {
+      "text": "crosses eleven countries with Algeria",
+      "startMs": 2212,
+      "endMs": 4688,
+      "words": [
+        {
+          "text": "crosses",
+          "startMs": 2212,
+          "endMs": 2688
+        },
+        {
+          "text": "eleven",
+          "startMs": 2700,
+          "endMs": 3100
+        },
+        {
+          "text": "countries",
+          "startMs": 3112,
+          "endMs": 3650
+        },
+        {
+          "text": "with",
+          "startMs": 3875,
+          "endMs": 4050
+        },
+        {
+          "text": "Algeria",
+          "startMs": 4062,
+          "endMs": 4688
+        }
+      ]
+    },
+    {
+      "text": "Libya and Egypt holding the largest",
+      "startMs": 4975,
+      "endMs": 6938,
+      "words": [
+        {
+          "text": "Libya",
+          "startMs": 4975,
+          "endMs": 5438
+        },
+        {
+          "text": "and",
+          "startMs": 5550,
+          "endMs": 5662
+        },
+        {
+          "text": "Egypt",
+          "startMs": 5675,
+          "endMs": 6062
+        },
+        {
+          "text": "holding",
+          "startMs": 6075,
+          "endMs": 6400
+        },
+        {
+          "text": "the",
+          "startMs": 6412,
+          "endMs": 6500
+        },
+        {
+          "text": "largest",
+          "startMs": 6512,
+          "endMs": 6938
+        }
+      ]
+    },
+    {
+      "text": "shares",
+      "startMs": 6950,
+      "endMs": 8400,
+      "words": [
+        {
+          "text": "shares",
+          "startMs": 6950,
+          "endMs": 8400
+        }
+      ]
+    }
+  ]
+}

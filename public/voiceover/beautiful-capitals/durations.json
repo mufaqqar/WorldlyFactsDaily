@@ -1,0 +1,35 @@
+{
+  "narrationRate": 1.28,
+  "fps": 30,
+  "durations": {
+    "01-intro": 17.88,
+    "10-copenhagen": 14.4,
+    "09-stockholm": 16.992,
+    "08-ljubljana": 15.648,
+    "07-lisbon": 13.152,
+    "06-amsterdam": 15.408,
+    "05-budapest": 14.568,
+    "04-vienna": 13.176,
+    "03-rome": 13.296,
+    "02-prague": 19.056,
+    "01-paris": 15.288,
+    "12-outro": 10.752
+  },
+  "sceneFrames": [
+    426,
+    344,
+    405,
+    373,
+    315,
+    368,
+    348,
+    315,
+    318,
+    453,
+    365,
+    258
+  ],
+  "engines": {
+    "Google TTS": 12
+  }
+}

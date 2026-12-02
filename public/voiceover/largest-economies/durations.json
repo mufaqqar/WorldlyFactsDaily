@@ -1,0 +1,35 @@
+{
+  "narrationRate": 1.22,
+  "fps": 30,
+  "durations": {
+    "01-intro": 17.16,
+    "10-brazil": 11.616,
+    "09-italy": 13.08,
+    "08-russia": 14.88,
+    "07-france": 10.752,
+    "06-india": 11.592,
+    "05-united-kingdom": 11.208,
+    "04-japan": 10.368,
+    "03-germany": 10.968,
+    "02-china": 15.936,
+    "01-united-states": 14.136,
+    "12-outro": 12.048
+  },
+  "sceneFrames": [
+    428,
+    292,
+    328,
+    372,
+    271,
+    292,
+    282,
+    261,
+    276,
+    398,
+    354,
+    303
+  ],
+  "engines": {
+    "Google TTS": 12
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "language": "en",
+  "durationMs": 8136,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 250
+    },
+    {
+      "text": "Sahara",
+      "startMs": 262,
+      "endMs": 838
+    },
+    {
+      "text": "is",
+      "startMs": 850,
+      "endMs": 988
+    },
+    {
+      "text": "a",
+      "startMs": 1000,
+      "endMs": 1075
+    },
+    {
+      "text": "record",
+      "startMs": 1088,
+      "endMs": 1462
+    },
+    {
+      "text": "of",
+      "startMs": 1475,
+      "endMs": 1538
+    },
+    {
+      "text": "a",
+      "startMs": 1550,
+      "endMs": 1612
+    },
+    {
+      "text": "changing",
+      "startMs": 1625,
+      "endMs": 2075
+    },
+    {
+      "text": "planet",
+      "startMs": 2088,
+      "endMs": 2500
+    },
+    {
+      "text": "written",
+      "startMs": 2762,
+      "endMs": 3038
+    },
+    {
+      "text": "in",
+      "startMs": 3050,
+      "endMs": 3188
+    },
+    {
+      "text": "sand",
+      "startMs": 3200,
+      "endMs": 3762
+    },
+    {
+      "text": "Follow",
+      "startMs": 4625,
+      "endMs": 5075
+    },
+    {
+      "text": "for",
+      "startMs": 5088,
+      "endMs": 5275
+    },
+    {
+      "text": "one",
+      "startMs": 5288,
+      "endMs": 5538
+    },
+    {
+      "text": "clear",
+      "startMs": 5550,
+      "endMs": 5850
+    },
+    {
+      "text": "story",
+      "startMs": 5862,
+      "endMs": 6362
+    },
+    {
+      "text": "every",
+      "startMs": 6562,
+      "endMs": 6875
+    },
+    {
+      "text": "day",
+      "startMs": 6888,
+      "endMs": 8136
+    }
+  ],
+  "cues": [
+    {
+      "text": "The Sahara is a record of a changing",
+      "startMs": 100,
+      "endMs": 2075,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 100,
+          "endMs": 250
+        },
+        {
+          "text": "Sahara",
+          "startMs": 262,
+          "endMs": 838
+        },
+        {
+          "text": "is",
+          "startMs": 850,
+          "endMs": 988
+        },
+        {
+          "text": "a",
+          "startMs": 1000,
+          "endMs": 1075
+        },
+        {
+          "text": "record",
+          "startMs": 1088,
+          "endMs": 1462
+        },
+        {
+          "text": "of",
+          "startMs": 1475,
+          "endMs": 1538
+        },
+        {
+          "text": "a",
+          "startMs": 1550,
+          "endMs": 1612
+        },
+        {
+          "text": "changing",
+          "startMs": 1625,
+          "endMs": 2075
+        }
+      ]
+    },
+    {
+      "text": "planet written in sand Follow for",
+      "startMs": 2088,
+      "endMs": 5275,
+      "words": [
+        {
+          "text": "planet",
+          "startMs": 2088,
+          "endMs": 2500
+        },
+        {
+          "text": "written",
+          "startMs": 2762,
+          "endMs": 3038
+        },
+        {
+          "text": "in",
+          "startMs": 3050,
+          "endMs": 3188
+        },
+        {
+          "text": "sand",
+          "startMs": 3200,
+          "endMs": 3762
+        },
+        {
+          "text": "Follow",
+          "startMs": 4625,
+          "endMs": 5075
+        },
+        {
+          "text": "for",
+          "startMs": 5088,
+          "endMs": 5275
+        }
+      ]
+    },
+    {
+      "text": "one clear story every day",
+      "startMs": 5288,
+      "endMs": 8136,
+      "words": [
+        {
+          "text": "one",
+          "startMs": 5288,
+          "endMs": 5538
+        },
+        {
+          "text": "clear",
+          "startMs": 5550,
+          "endMs": 5850
+        },
+        {
+          "text": "story",
+          "startMs": 5862,
+          "endMs": 6362
+        },
+        {
+          "text": "every",
+          "startMs": 6562,
+          "endMs": 6875
+        },
+        {
+          "text": "day",
+          "startMs": 6888,
+          "endMs": 8136
+        }
+      ]
+    }
+  ]
+}

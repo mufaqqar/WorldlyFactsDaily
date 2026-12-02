@@ -1,0 +1,84 @@
+{
+  "path": "D:\\automation\\remotion\\production\\demo-sahara\\audio\\mix.wav",
+  "exists": true,
+  "duration_ms": 86603,
+  "silence_ms": 2140,
+  "silence_ratio": 0.0247,
+  "integrated_lufs": -15.94,
+  "true_peak_db": -1.49,
+  "loudness_range": 2.5,
+  "loudness_threshold": -26.89,
+  "max_db": -1.49,
+  "max_db_source": "loudnorm.input_tp",
+  "filter_capabilities": [
+    "volumedetect unavailable; peak derived from loudnorm true peak"
+  ],
+  "generated_at": "2026-12-02T17:10:47+00:00",
+  "slug": "demo-sahara",
+  "timeline": [
+    {
+      "id": "01-intro",
+      "startMs": 0,
+      "durationMs": 7320,
+      "frames": 228
+    },
+    {
+      "id": "02-map",
+      "startMs": 7600,
+      "durationMs": 8400,
+      "frames": 260
+    },
+    {
+      "id": "03-fact",
+      "startMs": 16267,
+      "durationMs": 10728,
+      "frames": 330
+    },
+    {
+      "id": "04-timeline",
+      "startMs": 27267,
+      "durationMs": 15096,
+      "frames": 461
+    },
+    {
+      "id": "05-stats",
+      "startMs": 42633,
+      "durationMs": 10848,
+      "frames": 333
+    },
+    {
+      "id": "06-comparison",
+      "startMs": 53733,
+      "durationMs": 10488,
+      "frames": 323
+    },
+    {
+      "id": "07-ranking",
+      "startMs": 64500,
+      "durationMs": 9816,
+      "frames": 302
+    },
+    {
+      "id": "08-quote",
+      "startMs": 74567,
+      "durationMs": 3648,
+      "frames": 117
+    },
+    {
+      "id": "09-outro",
+      "startMs": 78467,
+      "durationMs": 8136,
+      "frames": 252
+    }
+  ],
+  "total_ms": 86867,
+  "music": "audio/music-billionaires.wav",
+  "music_volume": 0.14,
+  "ducking": true,
+  "ducking_method": "window",
+  "duck_ratio": 0.45,
+  "sfx_count": 10,
+  "warnings": [
+    "sidechaincompress unavailable in this ffmpeg build; used window ducking over narration"
+  ]
+}

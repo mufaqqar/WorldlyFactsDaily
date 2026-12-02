@@ -26,6 +26,10 @@
     "build:beautiful-capitals": "remotion render TopBeautifulCapitals out/top-beautiful-capitals-2026.mp4",
     "still:beautiful-capitals": "remotion still TopBeautifulCapitals out/top-beautiful-capitals-2026-thumbnail.png --frame=160",
     "build:educated-countries": "remotion render TopEducatedCountries out/top-educated-countries-2026.mp4",
+    "wfd:studio": "remotion studio",
+    "wfd:still": "remotion still WorldlyFactsVideo",
+    "wfd:render": "remotion render WorldlyFactsVideo",
+    "wfd:test": "python scripts/test_pipeline.py",
     "upgrade": "remotion upgrade"
   },
   "dependencies": {

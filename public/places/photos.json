@@ -1,0 +1,126 @@
+{
+  "provider": "Openverse (https://openverse.org)",
+  "note": "One photo per place. Attribution and source links below; replace any file and update data.ts to customise.",
+  "photos": {
+    "10-ubud": {
+      "file": "public/places/10-ubud.jpg",
+      "title": "Bali \u2013 Rice terrace",
+      "creator": "williamcho",
+      "license": "by-sa",
+      "license_version": "2.0",
+      "source": "flickr",
+      "source_url": "https://live.staticflickr.com/3207/2687336831_e414456616_b.jpg",
+      "detail_url": "https://www.flickr.com/photos/84493444@N00/2687336831",
+      "width": 685,
+      "height": 1023
+    },
+    "09-cappadocia": {
+      "file": "public/places/09-cappadocia.jpg",
+      "title": "Cappadocia Balloon flight",
+      "creator": "chris nelson dot ca",
+      "license": "by",
+      "license_version": "2.0",
+      "source": "flickr",
+      "source_url": "https://live.staticflickr.com/8599/16462671940_9cc9c550b7_b.jpg",
+      "detail_url": "https://www.flickr.com/photos/25063589@N00/16462671940",
+      "width": 768,
+      "height": 1024
+    },
+    "08-serengeti": {
+      "file": "public/places/08-serengeti.jpg",
+      "title": "Blue Wildebeest on migration",
+      "creator": "VSmithUK",
+      "license": "by",
+      "license_version": "2.0",
+      "source": "flickr",
+      "source_url": "https://live.staticflickr.com/3193/3076054622_b7275fd18d_b.jpg",
+      "detail_url": "https://www.flickr.com/photos/74733773@N00/3076054622",
+      "width": 768,
+      "height": 1024
+    },
+    "07-banff": {
+      "file": "public/places/07-banff.jpg",
+      "title": "Moraine Lake, Banff",
+      "creator": "jess_star87",
+      "license": "by",
+      "license_version": "2.0",
+      "source": "flickr",
+      "source_url": "https://live.staticflickr.com/5489/29490768053_449ebdb20d_b.jpg",
+      "detail_url": "https://www.flickr.com/photos/29058440@N00/29490768053",
+      "width": 768,
+      "height": 1024
+    },
+    "06-bora-bora": {
+      "file": "public/places/06-bora-bora.jpg",
+      "title": "bb8507_020, Bora Bora, French Polynesia",
+      "creator": "jimg944",
+      "license": "by",
+      "license_version": "2.0",
+      "source": "flickr",
+      "source_url": "https://live.staticflickr.com/43/112237100_b754513811_b.jpg",
+      "detail_url": "https://www.flickr.com/photos/21203533@N00/112237100",
+      "width": 693,
+      "height": 1024
+    },
+    "05-santorini": {
+      "file": "public/places/05-santorini.jpg",
+      "title": "Blue Dome @ Santorini Oia",
+      "creator": "kevinpoh",
+      "license": "by",
+      "license_version": "2.0",
+      "source": "flickr",
+      "source_url": "https://live.staticflickr.com/2001/5762170029_86b4a58224_b.jpg",
+      "detail_url": "https://www.flickr.com/photos/7679455@N03/5762170029",
+      "width": 855,
+      "height": 1024
+    },
+    "04-iguazu": {
+      "file": "public/places/04-iguazu.jpg",
+      "title": "Iguazu Falls, Argentina",
+      "creator": "Fearghal O'Nuallain",
+      "license": "by",
+      "license_version": "2.0",
+      "source": "flickr",
+      "source_url": "https://live.staticflickr.com/3376/3176387801_54b7157194_b.jpg",
+      "detail_url": "https://www.flickr.com/photos/11795120@N06/3176387801",
+      "width": 768,
+      "height": 1024
+    },
+    "03-ha-long": {
+      "file": "public/places/03-ha-long.jpg",
+      "title": "Ha Long Bay, Vietnam",
+      "creator": "David Berkowitz",
+      "license": "by",
+      "license_version": "2.0",
+      "source": "flickr",
+      "source_url": "https://live.staticflickr.com/3678/9062101825_c945846d25_b.jpg",
+      "detail_url": "https://www.flickr.com/photos/25897810@N00/9062101825",
+      "width": 768,
+      "height": 1024
+    },
+    "02-machu-picchu": {
+      "file": "public/places/02-machu-picchu.jpg",
+      "title": "Machu Picchu, Peru",
+      "creator": "exfordy",
+      "license": "by",
+      "license_version": "2.0",
+      "source": "flickr",
+      "source_url": "https://live.staticflickr.com/56/145268950_6c2fd122bd_b.jpg",
+      "detail_url": "https://www.flickr.com/photos/32659528@N00/145268950",
+      "width": 768,
+      "height": 1024
+    },
+    "01-jokulsarlon": {
+      "file": "public/places/01-jokulsarlon.jpg",
+      "title": "J\u00f6kuls\u00e1rl\u00f3n Glacier Lagoon",
+      "creator": "the tinz",
+      "license": "by",
+      "license_version": "2.0",
+      "source": "flickr",
+      "source_url": "https://live.staticflickr.com/7292/27039715404_8f9bce7c13_b.jpg",
+      "detail_url": "https://www.flickr.com/photos/24791293@N00/27039715404",
+      "width": 773,
+      "height": 1024
+    }
+  }
+}

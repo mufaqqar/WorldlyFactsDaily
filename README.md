@@ -4,6 +4,38 @@
 > Read it before any new video task — it holds the standing format, voice,
 > asset, QA and render rules, plus the job log.
 
+## WorldlyFactsDaily production system
+
+The repository also runs **WorldlyFactsDaily**, a spec-driven documentary short
+factory. A topic becomes research, a checked script, narration, word-synced
+captions, a cinematic Remotion composition, an audio mix, a QA report and a
+YouTube package — driven by JSON files in `production/<slug>/`.
+
+| Start | File |
+| --- | --- |
+| Pipeline commands | [`docs/PIPELINE.md`](./docs/PIPELINE.md) |
+| System design | [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) |
+| Project folder contract | [`production/README.md`](./production/README.md) |
+| Repo audit and plan | [`docs/AUDIT.md`](./docs/AUDIT.md) |
+| Agent team | [`.opencode/agents/`](./.opencode/agents) (mirror in [`agents/`](./agents)) |
+| Production skills | [`.opencode/skills/`](./.opencode/skills) (mirror in [`skills/`](./skills)) |
+
+```bash
+python scripts/pipeline.py new --topic "<topic>" --project <slug>
+python scripts/pipeline.py all --project <slug> --stills --ocr
+python scripts/pipeline.py status --project <slug>
+```
+
+The cinematic template is the single `WorldlyFactsVideo` composition
+(`src/templates/documentary/`), rendered with
+`--props=production/<slug>/spec.json`. It supports vertical 1080×1920,
+landscape 1920×1080 and square, nine scene types, maps from bundled Natural
+Earth data, word-synced captions, music ducking and scene-level SFX.
+
+`production/demo-sahara/` is an end-to-end test project, not a queued video.
+
+---
+
 Fifteen compositions built with [Remotion](https://remotion.dev): three landscape
 1920×1080 videos and ten vertical 1080×1920 videos, most of them data stories
 with voiceover.
@@ -755,6 +787,12 @@ public/audio/               original music and SFX for the data-story videos
 The `remotion-best-practices` skill is installed at project level in
 `.agents/skills/remotion-best-practices` (tracked by `skills-lock.json`), so any
 agent working here gets Remotion-specific guidance.
+
+The WorldlyFactsDaily studio adds eight production skills in `.opencode/skills/`:
+`research-sourcing`, `factual-scriptwriting`, `voiceover-production`,
+`visual-assets-licensing`, `remotion-documentary-scenes`, `audio-mix-captions`,
+`video-quality-gate` and `youtube-packaging`. They are mirrored to `skills/` for
+reading; run `python scripts/sync_definitions.py` after editing either copy.
 
 ```bash
 npx skills add remotion-dev/skills --skill remotion-best-practices --agent opencode --copy

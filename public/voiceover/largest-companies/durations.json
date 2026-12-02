@@ -1,0 +1,35 @@
+{
+  "narrationRate": 1.22,
+  "fps": 30,
+  "durations": {
+    "01-intro": 18.528,
+    "10-cnpc": 15.096,
+    "09-cvs-health": 13.488,
+    "08-alphabet": 16.128,
+    "07-mckesson": 14.688,
+    "06-apple": 14.688,
+    "05-saudi-aramco": 15.408,
+    "04-unitedhealth": 12.888,
+    "03-state-grid": 15.24,
+    "02-walmart": 14.496,
+    "01-amazon": 14.568,
+    "12-outro": 11.16
+  },
+  "sceneFrames": [
+    462,
+    378,
+    338,
+    403,
+    368,
+    368,
+    385,
+    323,
+    381,
+    363,
+    365,
+    281
+  ],
+  "engines": {
+    "Google TTS": 12
+  }
+}

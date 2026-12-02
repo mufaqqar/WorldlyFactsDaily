@@ -1,0 +1,410 @@
+{
+  "language": "en",
+  "durationMs": 15096,
+  "words": [
+    {
+      "text": "Around",
+      "startMs": 100,
+      "endMs": 500
+    },
+    {
+      "text": "fourteen",
+      "startMs": 512,
+      "endMs": 1088
+    },
+    {
+      "text": "and",
+      "startMs": 1100,
+      "endMs": 1200
+    },
+    {
+      "text": "a",
+      "startMs": 1212,
+      "endMs": 1250
+    },
+    {
+      "text": "half",
+      "startMs": 1262,
+      "endMs": 1562
+    },
+    {
+      "text": "thousand",
+      "startMs": 1575,
+      "endMs": 1975
+    },
+    {
+      "text": "years",
+      "startMs": 1988,
+      "endMs": 2238
+    },
+    {
+      "text": "ago",
+      "startMs": 2250,
+      "endMs": 2600
+    },
+    {
+      "text": "the",
+      "startMs": 2838,
+      "endMs": 2938
+    },
+    {
+      "text": "climate",
+      "startMs": 2950,
+      "endMs": 3338
+    },
+    {
+      "text": "shifted",
+      "startMs": 3350,
+      "endMs": 3912
+    },
+    {
+      "text": "For",
+      "startMs": 4775,
+      "endMs": 4988
+    },
+    {
+      "text": "thousands",
+      "startMs": 5000,
+      "endMs": 5500
+    },
+    {
+      "text": "of",
+      "startMs": 5512,
+      "endMs": 5575
+    },
+    {
+      "text": "years",
+      "startMs": 5588,
+      "endMs": 6062
+    },
+    {
+      "text": "grasses",
+      "startMs": 6188,
+      "endMs": 6775
+    },
+    {
+      "text": "and",
+      "startMs": 6875,
+      "endMs": 6962
+    },
+    {
+      "text": "lakes",
+      "startMs": 6975,
+      "endMs": 7238
+    },
+    {
+      "text": "covered",
+      "startMs": 7250,
+      "endMs": 7562
+    },
+    {
+      "text": "much",
+      "startMs": 7575,
+      "endMs": 7838
+    },
+    {
+      "text": "of",
+      "startMs": 7850,
+      "endMs": 7950
+    },
+    {
+      "text": "the",
+      "startMs": 7962,
+      "endMs": 8038
+    },
+    {
+      "text": "Sahara",
+      "startMs": 8050,
+      "endMs": 8638
+    },
+    {
+      "text": "Then",
+      "startMs": 9500,
+      "endMs": 9900
+    },
+    {
+      "text": "about",
+      "startMs": 10075,
+      "endMs": 10362
+    },
+    {
+      "text": "five",
+      "startMs": 10375,
+      "endMs": 10725
+    },
+    {
+      "text": "thousand",
+      "startMs": 10738,
+      "endMs": 11162
+    },
+    {
+      "text": "years",
+      "startMs": 11175,
+      "endMs": 11425
+    },
+    {
+      "text": "ago",
+      "startMs": 11438,
+      "endMs": 11800
+    },
+    {
+      "text": "the",
+      "startMs": 12050,
+      "endMs": 12162
+    },
+    {
+      "text": "rains",
+      "startMs": 12175,
+      "endMs": 12588
+    },
+    {
+      "text": "failed",
+      "startMs": 12600,
+      "endMs": 13050
+    },
+    {
+      "text": "and",
+      "startMs": 13062,
+      "endMs": 13188
+    },
+    {
+      "text": "the",
+      "startMs": 13200,
+      "endMs": 13275
+    },
+    {
+      "text": "sand",
+      "startMs": 13288,
+      "endMs": 13625
+    },
+    {
+      "text": "returned",
+      "startMs": 13638,
+      "endMs": 15096
+    }
+  ],
+  "cues": [
+    {
+      "text": "Around fourteen and a half thousand years",
+      "startMs": 100,
+      "endMs": 2238,
+      "words": [
+        {
+          "text": "Around",
+          "startMs": 100,
+          "endMs": 500
+        },
+        {
+          "text": "fourteen",
+          "startMs": 512,
+          "endMs": 1088
+        },
+        {
+          "text": "and",
+          "startMs": 1100,
+          "endMs": 1200
+        },
+        {
+          "text": "a",
+          "startMs": 1212,
+          "endMs": 1250
+        },
+        {
+          "text": "half",
+          "startMs": 1262,
+          "endMs": 1562
+        },
+        {
+          "text": "thousand",
+          "startMs": 1575,
+          "endMs": 1975
+        },
+        {
+          "text": "years",
+          "startMs": 1988,
+          "endMs": 2238
+        }
+      ]
+    },
+    {
+      "text": "ago the climate shifted For",
+      "startMs": 2250,
+      "endMs": 4988,
+      "words": [
+        {
+          "text": "ago",
+          "startMs": 2250,
+          "endMs": 2600
+        },
+        {
+          "text": "the",
+          "startMs": 2838,
+          "endMs": 2938
+        },
+        {
+          "text": "climate",
+          "startMs": 2950,
+          "endMs": 3338
+        },
+        {
+          "text": "shifted",
+          "startMs": 3350,
+          "endMs": 3912
+        },
+        {
+          "text": "For",
+          "startMs": 4775,
+          "endMs": 4988
+        }
+      ]
+    },
+    {
+      "text": "thousands of years grasses and lakes",
+      "startMs": 5000,
+      "endMs": 7238,
+      "words": [
+        {
+          "text": "thousands",
+          "startMs": 5000,
+          "endMs": 5500
+        },
+        {
+          "text": "of",
+          "startMs": 5512,
+          "endMs": 5575
+        },
+        {
+          "text": "years",
+          "startMs": 5588,
+          "endMs": 6062
+        },
+        {
+          "text": "grasses",
+          "startMs": 6188,
+          "endMs": 6775
+        },
+        {
+          "text": "and",
+          "startMs": 6875,
+          "endMs": 6962
+        },
+        {
+          "text": "lakes",
+          "startMs": 6975,
+          "endMs": 7238
+        }
+      ]
+    },
+    {
+      "text": "covered much of the Sahara Then about",
+      "startMs": 7250,
+      "endMs": 10362,
+      "words": [
+        {
+          "text": "covered",
+          "startMs": 7250,
+          "endMs": 7562
+        },
+        {
+          "text": "much",
+          "startMs": 7575,
+          "endMs": 7838
+        },
+        {
+          "text": "of",
+          "startMs": 7850,
+          "endMs": 7950
+        },
+        {
+          "text": "the",
+          "startMs": 7962,
+          "endMs": 8038
+        },
+        {
+          "text": "Sahara",
+          "startMs": 8050,
+          "endMs": 8638
+        },
+        {
+          "text": "Then",
+          "startMs": 9500,
+          "endMs": 9900
+        },
+        {
+          "text": "about",
+          "startMs": 10075,
+          "endMs": 10362
+        }
+      ]
+    },
+    {
+      "text": "five thousand years ago the rains failed",
+      "startMs": 10375,
+      "endMs": 13050,
+      "words": [
+        {
+          "text": "five",
+          "startMs": 10375,
+          "endMs": 10725
+        },
+        {
+          "text": "thousand",
+          "startMs": 10738,
+          "endMs": 11162
+        },
+        {
+          "text": "years",
+          "startMs": 11175,
+          "endMs": 11425
+        },
+        {
+          "text": "ago",
+          "startMs": 11438,
+          "endMs": 11800
+        },
+        {
+          "text": "the",
+          "startMs": 12050,
+          "endMs": 12162
+        },
+        {
+          "text": "rains",
+          "startMs": 12175,
+          "endMs": 12588
+        },
+        {
+          "text": "failed",
+          "startMs": 12600,
+          "endMs": 13050
+        }
+      ]
+    },
+    {
+      "text": "and the sand returned",
+      "startMs": 13062,
+      "endMs": 15096,
+      "words": [
+        {
+          "text": "and",
+          "startMs": 13062,
+          "endMs": 13188
+        },
+        {
+          "text": "the",
+          "startMs": 13200,
+          "endMs": 13275
+        },
+        {
+          "text": "sand",
+          "startMs": 13288,
+          "endMs": 13625
+        },
+        {
+          "text": "returned",
+          "startMs": 13638,
+          "endMs": 15096
+        }
+      ]
+    }
+  ]
+}

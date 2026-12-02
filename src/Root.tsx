@@ -163,10 +163,29 @@ import {
   TopBillionaireMansions,
   WIDTH as BILLIONAIRE_MANSIONS_WIDTH,
 } from "./billionaire-mansions/MainVideo";
+import {
+  calculateMetadata as calculateWorldlyFactsMetadata,
+  VIDEO_FALLBACK_FRAMES,
+  VIDEO_FALLBACK_SPEC,
+  VIDEO_FPS,
+  VIDEO_HEIGHT,
+  VIDEO_WIDTH,
+  WorldlyFactsVideo,
+} from "./templates/documentary/MainVideo";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="WorldlyFactsVideo"
+        component={WorldlyFactsVideo}
+        durationInFrames={VIDEO_FALLBACK_FRAMES}
+        fps={VIDEO_FPS}
+        width={VIDEO_WIDTH}
+        height={VIDEO_HEIGHT}
+        defaultProps={VIDEO_FALLBACK_SPEC}
+        calculateMetadata={calculateWorldlyFactsMetadata}
+      />
       <Composition
         id="TopEducatedCountries"
         component={TopEducatedCountries}

@@ -1,0 +1,219 @@
+{
+  "language": "en",
+  "durationMs": 7320,
+  "words": [
+    {
+      "text": "One",
+      "startMs": 100,
+      "endMs": 388
+    },
+    {
+      "text": "desert",
+      "startMs": 400,
+      "endMs": 762
+    },
+    {
+      "text": "covers",
+      "startMs": 775,
+      "endMs": 1162
+    },
+    {
+      "text": "almost",
+      "startMs": 1175,
+      "endMs": 1562
+    },
+    {
+      "text": "a",
+      "startMs": 1575,
+      "endMs": 1638
+    },
+    {
+      "text": "third",
+      "startMs": 1650,
+      "endMs": 1988
+    },
+    {
+      "text": "of",
+      "startMs": 2000,
+      "endMs": 2088
+    },
+    {
+      "text": "Africa",
+      "startMs": 2100,
+      "endMs": 2688
+    },
+    {
+      "text": "It",
+      "startMs": 3550,
+      "endMs": 3675
+    },
+    {
+      "text": "is",
+      "startMs": 3688,
+      "endMs": 3800
+    },
+    {
+      "text": "not",
+      "startMs": 3812,
+      "endMs": 4075
+    },
+    {
+      "text": "empty",
+      "startMs": 4088,
+      "endMs": 4488
+    },
+    {
+      "text": "and",
+      "startMs": 4688,
+      "endMs": 4825
+    },
+    {
+      "text": "it",
+      "startMs": 4838,
+      "endMs": 4900
+    },
+    {
+      "text": "has",
+      "startMs": 4912,
+      "endMs": 5075
+    },
+    {
+      "text": "not",
+      "startMs": 5088,
+      "endMs": 5338
+    },
+    {
+      "text": "always",
+      "startMs": 5350,
+      "endMs": 5700
+    },
+    {
+      "text": "been",
+      "startMs": 5712,
+      "endMs": 5888
+    },
+    {
+      "text": "sand",
+      "startMs": 5900,
+      "endMs": 7320
+    }
+  ],
+  "cues": [
+    {
+      "text": "One desert covers almost a third of Africa",
+      "startMs": 100,
+      "endMs": 2688,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 100,
+          "endMs": 388
+        },
+        {
+          "text": "desert",
+          "startMs": 400,
+          "endMs": 762
+        },
+        {
+          "text": "covers",
+          "startMs": 775,
+          "endMs": 1162
+        },
+        {
+          "text": "almost",
+          "startMs": 1175,
+          "endMs": 1562
+        },
+        {
+          "text": "a",
+          "startMs": 1575,
+          "endMs": 1638
+        },
+        {
+          "text": "third",
+          "startMs": 1650,
+          "endMs": 1988
+        },
+        {
+          "text": "of",
+          "startMs": 2000,
+          "endMs": 2088
+        },
+        {
+          "text": "Africa",
+          "startMs": 2100,
+          "endMs": 2688
+        }
+      ]
+    },
+    {
+      "text": "It is not empty and it has not always",
+      "startMs": 3550,
+      "endMs": 5700,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 3550,
+          "endMs": 3675
+        },
+        {
+          "text": "is",
+          "startMs": 3688,
+          "endMs": 3800
+        },
+        {
+          "text": "not",
+          "startMs": 3812,
+          "endMs": 4075
+        },
+        {
+          "text": "empty",
+          "startMs": 4088,
+          "endMs": 4488
+        },
+        {
+          "text": "and",
+          "startMs": 4688,
+          "endMs": 4825
+        },
+        {
+          "text": "it",
+          "startMs": 4838,
+          "endMs": 4900
+        },
+        {
+          "text": "has",
+          "startMs": 4912,
+          "endMs": 5075
+        },
+        {
+          "text": "not",
+          "startMs": 5088,
+          "endMs": 5338
+        },
+        {
+          "text": "always",
+          "startMs": 5350,
+          "endMs": 5700
+        }
+      ]
+    },
+    {
+      "text": "been sand",
+      "startMs": 5712,
+      "endMs": 7320,
+      "words": [
+        {
+          "text": "been",
+          "startMs": 5712,
+          "endMs": 5888
+        },
+        {
+          "text": "sand",
+          "startMs": 5900,
+          "endMs": 7320
+        }
+      ]
+    }
+  ]
+}

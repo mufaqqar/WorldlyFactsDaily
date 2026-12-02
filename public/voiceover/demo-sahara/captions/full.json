@@ -1,0 +1,2788 @@
+{
+  "language": "en",
+  "durationMs": 86480,
+  "words": [
+    {
+      "text": "One",
+      "startMs": 100,
+      "endMs": 388,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "desert",
+      "startMs": 400,
+      "endMs": 762,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "covers",
+      "startMs": 775,
+      "endMs": 1162,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "almost",
+      "startMs": 1175,
+      "endMs": 1562,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "a",
+      "startMs": 1575,
+      "endMs": 1638,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "third",
+      "startMs": 1650,
+      "endMs": 1988,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "of",
+      "startMs": 2000,
+      "endMs": 2088,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "Africa",
+      "startMs": 2100,
+      "endMs": 2688,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "It",
+      "startMs": 3550,
+      "endMs": 3675,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "is",
+      "startMs": 3688,
+      "endMs": 3800,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "not",
+      "startMs": 3812,
+      "endMs": 4075,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "empty",
+      "startMs": 4088,
+      "endMs": 4488,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "and",
+      "startMs": 4688,
+      "endMs": 4825,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "it",
+      "startMs": 4838,
+      "endMs": 4900,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "has",
+      "startMs": 4912,
+      "endMs": 5075,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "not",
+      "startMs": 5088,
+      "endMs": 5338,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "always",
+      "startMs": 5350,
+      "endMs": 5700,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "been",
+      "startMs": 5712,
+      "endMs": 5888,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "sand",
+      "startMs": 5900,
+      "endMs": 7320,
+      "sceneId": "01-intro"
+    },
+    {
+      "text": "From",
+      "startMs": 7670,
+      "endMs": 7895,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "the",
+      "startMs": 7908,
+      "endMs": 7995,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "Atlantic",
+      "startMs": 8008,
+      "endMs": 8508,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "to",
+      "startMs": 8520,
+      "endMs": 8608,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "the",
+      "startMs": 8620,
+      "endMs": 8732,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "Red",
+      "startMs": 8745,
+      "endMs": 8982,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "Sea",
+      "startMs": 8995,
+      "endMs": 9370,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "it",
+      "startMs": 9645,
+      "endMs": 9770,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "crosses",
+      "startMs": 9782,
+      "endMs": 10258,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "eleven",
+      "startMs": 10270,
+      "endMs": 10670,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "countries",
+      "startMs": 10682,
+      "endMs": 11220,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "with",
+      "startMs": 11445,
+      "endMs": 11620,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "Algeria",
+      "startMs": 11632,
+      "endMs": 12258,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "Libya",
+      "startMs": 12545,
+      "endMs": 13008,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "and",
+      "startMs": 13120,
+      "endMs": 13232,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "Egypt",
+      "startMs": 13245,
+      "endMs": 13632,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "holding",
+      "startMs": 13645,
+      "endMs": 13970,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "the",
+      "startMs": 13982,
+      "endMs": 14070,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "largest",
+      "startMs": 14082,
+      "endMs": 14508,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "shares",
+      "startMs": 14520,
+      "endMs": 15970,
+      "sceneId": "02-map"
+    },
+    {
+      "text": "At",
+      "startMs": 16320,
+      "endMs": 16482,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "about",
+      "startMs": 16495,
+      "endMs": 16770,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "nine",
+      "startMs": 16782,
+      "endMs": 17108,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "point",
+      "startMs": 17120,
+      "endMs": 17420,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "two",
+      "startMs": 17432,
+      "endMs": 17620,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "million",
+      "startMs": 17632,
+      "endMs": 18020,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "square",
+      "startMs": 18032,
+      "endMs": 18358,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "kilometres",
+      "startMs": 18370,
+      "endMs": 19082,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "the",
+      "startMs": 19295,
+      "endMs": 19408,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "Sahara",
+      "startMs": 19420,
+      "endMs": 19970,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "is",
+      "startMs": 19982,
+      "endMs": 20132,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "the",
+      "startMs": 20145,
+      "endMs": 20245,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "largest",
+      "startMs": 20258,
+      "endMs": 20695,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "hot",
+      "startMs": 20708,
+      "endMs": 20958,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "desert",
+      "startMs": 20970,
+      "endMs": 21282,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "on",
+      "startMs": 21295,
+      "endMs": 21432,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "Earth",
+      "startMs": 21445,
+      "endMs": 21782,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "and",
+      "startMs": 22082,
+      "endMs": 22195,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "the",
+      "startMs": 22208,
+      "endMs": 22308,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "third",
+      "startMs": 22320,
+      "endMs": 22632,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "largest",
+      "startMs": 22645,
+      "endMs": 23108,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "of",
+      "startMs": 23120,
+      "endMs": 23208,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "any",
+      "startMs": 23220,
+      "endMs": 23408,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "kind",
+      "startMs": 23420,
+      "endMs": 23845,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "behind",
+      "startMs": 24070,
+      "endMs": 24495,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "Antarctica",
+      "startMs": 24508,
+      "endMs": 25132,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "and",
+      "startMs": 25245,
+      "endMs": 25370,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "the",
+      "startMs": 25382,
+      "endMs": 25482,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "Arctic",
+      "startMs": 25495,
+      "endMs": 26948,
+      "sceneId": "03-fact"
+    },
+    {
+      "text": "Around",
+      "startMs": 27298,
+      "endMs": 27698,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "fourteen",
+      "startMs": 27710,
+      "endMs": 28286,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "and",
+      "startMs": 28298,
+      "endMs": 28398,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "a",
+      "startMs": 28410,
+      "endMs": 28448,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "half",
+      "startMs": 28460,
+      "endMs": 28760,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "thousand",
+      "startMs": 28773,
+      "endMs": 29173,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "years",
+      "startMs": 29186,
+      "endMs": 29436,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "ago",
+      "startMs": 29448,
+      "endMs": 29798,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "the",
+      "startMs": 30036,
+      "endMs": 30136,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "climate",
+      "startMs": 30148,
+      "endMs": 30536,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "shifted",
+      "startMs": 30548,
+      "endMs": 31110,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "For",
+      "startMs": 31973,
+      "endMs": 32186,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "thousands",
+      "startMs": 32198,
+      "endMs": 32698,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "of",
+      "startMs": 32710,
+      "endMs": 32773,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "years",
+      "startMs": 32786,
+      "endMs": 33260,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "grasses",
+      "startMs": 33386,
+      "endMs": 33973,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "and",
+      "startMs": 34073,
+      "endMs": 34160,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "lakes",
+      "startMs": 34173,
+      "endMs": 34436,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "covered",
+      "startMs": 34448,
+      "endMs": 34760,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "much",
+      "startMs": 34773,
+      "endMs": 35036,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "of",
+      "startMs": 35048,
+      "endMs": 35148,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "the",
+      "startMs": 35160,
+      "endMs": 35236,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "Sahara",
+      "startMs": 35248,
+      "endMs": 35836,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "Then",
+      "startMs": 36698,
+      "endMs": 37098,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "about",
+      "startMs": 37273,
+      "endMs": 37560,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "five",
+      "startMs": 37573,
+      "endMs": 37923,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "thousand",
+      "startMs": 37936,
+      "endMs": 38360,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "years",
+      "startMs": 38373,
+      "endMs": 38623,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "ago",
+      "startMs": 38636,
+      "endMs": 38998,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "the",
+      "startMs": 39248,
+      "endMs": 39360,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "rains",
+      "startMs": 39373,
+      "endMs": 39786,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "failed",
+      "startMs": 39798,
+      "endMs": 40248,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "and",
+      "startMs": 40260,
+      "endMs": 40386,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "the",
+      "startMs": 40398,
+      "endMs": 40473,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "sand",
+      "startMs": 40486,
+      "endMs": 40823,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "returned",
+      "startMs": 40836,
+      "endMs": 42294,
+      "sceneId": "04-timeline"
+    },
+    {
+      "text": "The",
+      "startMs": 42644,
+      "endMs": 42782,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "scale",
+      "startMs": 42794,
+      "endMs": 43206,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "is",
+      "startMs": 43219,
+      "endMs": 43344,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "hard",
+      "startMs": 43356,
+      "endMs": 43582,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "to",
+      "startMs": 43594,
+      "endMs": 43669,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "picture",
+      "startMs": 43682,
+      "endMs": 44144,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "an",
+      "startMs": 44419,
+      "endMs": 44569,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "area",
+      "startMs": 44582,
+      "endMs": 44894,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "close",
+      "startMs": 44906,
+      "endMs": 45219,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "to",
+      "startMs": 45232,
+      "endMs": 45319,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "the",
+      "startMs": 45332,
+      "endMs": 45382,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "United",
+      "startMs": 45394,
+      "endMs": 45819,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "States",
+      "startMs": 45832,
+      "endMs": 46319,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "rainfall",
+      "startMs": 46569,
+      "endMs": 47119,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "under",
+      "startMs": 47132,
+      "endMs": 47344,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "twenty-five",
+      "startMs": 47356,
+      "endMs": 47944,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "millimetres",
+      "startMs": 47956,
+      "endMs": 48469,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "a",
+      "startMs": 48482,
+      "endMs": 48519,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "year",
+      "startMs": 48532,
+      "endMs": 48894,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "and",
+      "startMs": 49169,
+      "endMs": 49269,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "a",
+      "startMs": 49282,
+      "endMs": 49332,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "population",
+      "startMs": 49344,
+      "endMs": 50006,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "density",
+      "startMs": 50019,
+      "endMs": 50432,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "below",
+      "startMs": 50444,
+      "endMs": 50806,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "one",
+      "startMs": 50819,
+      "endMs": 51044,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "person",
+      "startMs": 51056,
+      "endMs": 51419,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "per",
+      "startMs": 51432,
+      "endMs": 51582,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "square",
+      "startMs": 51594,
+      "endMs": 51932,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "kilometre",
+      "startMs": 51944,
+      "endMs": 53392,
+      "sceneId": "05-stats"
+    },
+    {
+      "text": "Put",
+      "startMs": 53742,
+      "endMs": 53904,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "it",
+      "startMs": 53917,
+      "endMs": 54017,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "beside",
+      "startMs": 54030,
+      "endMs": 54442,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "the",
+      "startMs": 54454,
+      "endMs": 54492,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "United",
+      "startMs": 54504,
+      "endMs": 54917,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "States",
+      "startMs": 54930,
+      "endMs": 55430,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "nine",
+      "startMs": 55742,
+      "endMs": 56067,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "point",
+      "startMs": 56080,
+      "endMs": 56367,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "two",
+      "startMs": 56380,
+      "endMs": 56580,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "million",
+      "startMs": 56592,
+      "endMs": 56980,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "square",
+      "startMs": 56992,
+      "endMs": 57330,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "kilometres",
+      "startMs": 57342,
+      "endMs": 57930,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "against",
+      "startMs": 57942,
+      "endMs": 58317,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "nine",
+      "startMs": 58330,
+      "endMs": 58617,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "point",
+      "startMs": 58630,
+      "endMs": 58930,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "eight",
+      "startMs": 58942,
+      "endMs": 59254,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "A",
+      "startMs": 60117,
+      "endMs": 60230,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "single",
+      "startMs": 60242,
+      "endMs": 60642,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "desert",
+      "startMs": 60654,
+      "endMs": 61092,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "almost",
+      "startMs": 61330,
+      "endMs": 61730,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "the",
+      "startMs": 61742,
+      "endMs": 61842,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "size",
+      "startMs": 61854,
+      "endMs": 62267,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "of",
+      "startMs": 62280,
+      "endMs": 62330,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "a",
+      "startMs": 62342,
+      "endMs": 62417,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "superpower",
+      "startMs": 62430,
+      "endMs": 64130,
+      "sceneId": "06-comparison"
+    },
+    {
+      "text": "Only",
+      "startMs": 64480,
+      "endMs": 64805,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "the",
+      "startMs": 64818,
+      "endMs": 64942,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "polar",
+      "startMs": 64955,
+      "endMs": 65318,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "deserts",
+      "startMs": 65330,
+      "endMs": 65730,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "are",
+      "startMs": 65742,
+      "endMs": 65880,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "larger",
+      "startMs": 65892,
+      "endMs": 66455,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "Antarctica",
+      "startMs": 67318,
+      "endMs": 68005,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "and",
+      "startMs": 68018,
+      "endMs": 68118,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "the",
+      "startMs": 68130,
+      "endMs": 68230,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "Arctic",
+      "startMs": 68242,
+      "endMs": 68630,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "outrank",
+      "startMs": 68642,
+      "endMs": 69042,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "the",
+      "startMs": 69055,
+      "endMs": 69142,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "Sahara",
+      "startMs": 69155,
+      "endMs": 69668,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "the",
+      "startMs": 69980,
+      "endMs": 70055,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "Arabian",
+      "startMs": 70068,
+      "endMs": 70618,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "and",
+      "startMs": 70630,
+      "endMs": 70730,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "Gobi",
+      "startMs": 70742,
+      "endMs": 71068,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "deserts",
+      "startMs": 71080,
+      "endMs": 71492,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "are",
+      "startMs": 71505,
+      "endMs": 71642,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "less",
+      "startMs": 71655,
+      "endMs": 71918,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "than",
+      "startMs": 71930,
+      "endMs": 72068,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "a",
+      "startMs": 72080,
+      "endMs": 72130,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "third",
+      "startMs": 72142,
+      "endMs": 72480,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "of",
+      "startMs": 72492,
+      "endMs": 72568,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "its",
+      "startMs": 72580,
+      "endMs": 72742,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "size",
+      "startMs": 72755,
+      "endMs": 74196,
+      "sceneId": "07-ranking"
+    },
+    {
+      "text": "The",
+      "startMs": 74546,
+      "endMs": 74696,
+      "sceneId": "08-quote"
+    },
+    {
+      "text": "Sahara",
+      "startMs": 74708,
+      "endMs": 75234,
+      "sceneId": "08-quote"
+    },
+    {
+      "text": "is",
+      "startMs": 75246,
+      "endMs": 75384,
+      "sceneId": "08-quote"
+    },
+    {
+      "text": "the",
+      "startMs": 75396,
+      "endMs": 75496,
+      "sceneId": "08-quote"
+    },
+    {
+      "text": "largest",
+      "startMs": 75508,
+      "endMs": 75946,
+      "sceneId": "08-quote"
+    },
+    {
+      "text": "hot",
+      "startMs": 75958,
+      "endMs": 76196,
+      "sceneId": "08-quote"
+    },
+    {
+      "text": "desert",
+      "startMs": 76208,
+      "endMs": 76558,
+      "sceneId": "08-quote"
+    },
+    {
+      "text": "in",
+      "startMs": 76571,
+      "endMs": 76646,
+      "sceneId": "08-quote"
+    },
+    {
+      "text": "the",
+      "startMs": 76658,
+      "endMs": 76734,
+      "sceneId": "08-quote"
+    },
+    {
+      "text": "world",
+      "startMs": 76746,
+      "endMs": 78094,
+      "sceneId": "08-quote"
+    },
+    {
+      "text": "The",
+      "startMs": 78444,
+      "endMs": 78594,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "Sahara",
+      "startMs": 78606,
+      "endMs": 79182,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "is",
+      "startMs": 79194,
+      "endMs": 79332,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "a",
+      "startMs": 79344,
+      "endMs": 79419,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "record",
+      "startMs": 79432,
+      "endMs": 79806,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "of",
+      "startMs": 79819,
+      "endMs": 79882,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "a",
+      "startMs": 79894,
+      "endMs": 79956,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "changing",
+      "startMs": 79969,
+      "endMs": 80419,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "planet",
+      "startMs": 80432,
+      "endMs": 80844,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "written",
+      "startMs": 81106,
+      "endMs": 81382,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "in",
+      "startMs": 81394,
+      "endMs": 81532,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "sand",
+      "startMs": 81544,
+      "endMs": 82106,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "Follow",
+      "startMs": 82969,
+      "endMs": 83419,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "for",
+      "startMs": 83432,
+      "endMs": 83619,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "one",
+      "startMs": 83632,
+      "endMs": 83882,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "clear",
+      "startMs": 83894,
+      "endMs": 84194,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "story",
+      "startMs": 84206,
+      "endMs": 84706,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "every",
+      "startMs": 84906,
+      "endMs": 85219,
+      "sceneId": "09-outro"
+    },
+    {
+      "text": "day",
+      "startMs": 85232,
+      "endMs": 86480,
+      "sceneId": "09-outro"
+    }
+  ],
+  "cues": [
+    {
+      "text": "One desert covers almost a third of Africa",
+      "startMs": 100,
+      "endMs": 2688,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 100,
+          "endMs": 388,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "desert",
+          "startMs": 400,
+          "endMs": 762,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "covers",
+          "startMs": 775,
+          "endMs": 1162,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "almost",
+          "startMs": 1175,
+          "endMs": 1562,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "a",
+          "startMs": 1575,
+          "endMs": 1638,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "third",
+          "startMs": 1650,
+          "endMs": 1988,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "of",
+          "startMs": 2000,
+          "endMs": 2088,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "Africa",
+          "startMs": 2100,
+          "endMs": 2688,
+          "sceneId": "01-intro"
+        }
+      ]
+    },
+    {
+      "text": "It is not empty and it has not always",
+      "startMs": 3550,
+      "endMs": 5700,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 3550,
+          "endMs": 3675,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "is",
+          "startMs": 3688,
+          "endMs": 3800,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "not",
+          "startMs": 3812,
+          "endMs": 4075,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "empty",
+          "startMs": 4088,
+          "endMs": 4488,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "and",
+          "startMs": 4688,
+          "endMs": 4825,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "it",
+          "startMs": 4838,
+          "endMs": 4900,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "has",
+          "startMs": 4912,
+          "endMs": 5075,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "not",
+          "startMs": 5088,
+          "endMs": 5338,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "always",
+          "startMs": 5350,
+          "endMs": 5700,
+          "sceneId": "01-intro"
+        }
+      ]
+    },
+    {
+      "text": "been sand From the Atlantic to the",
+      "startMs": 5712,
+      "endMs": 8732,
+      "words": [
+        {
+          "text": "been",
+          "startMs": 5712,
+          "endMs": 5888,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "sand",
+          "startMs": 5900,
+          "endMs": 7320,
+          "sceneId": "01-intro"
+        },
+        {
+          "text": "From",
+          "startMs": 7670,
+          "endMs": 7895,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "the",
+          "startMs": 7908,
+          "endMs": 7995,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "Atlantic",
+          "startMs": 8008,
+          "endMs": 8508,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "to",
+          "startMs": 8520,
+          "endMs": 8608,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "the",
+          "startMs": 8620,
+          "endMs": 8732,
+          "sceneId": "02-map"
+        }
+      ]
+    },
+    {
+      "text": "Red Sea it crosses eleven countries with",
+      "startMs": 8745,
+      "endMs": 11620,
+      "words": [
+        {
+          "text": "Red",
+          "startMs": 8745,
+          "endMs": 8982,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "Sea",
+          "startMs": 8995,
+          "endMs": 9370,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "it",
+          "startMs": 9645,
+          "endMs": 9770,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "crosses",
+          "startMs": 9782,
+          "endMs": 10258,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "eleven",
+          "startMs": 10270,
+          "endMs": 10670,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "countries",
+          "startMs": 10682,
+          "endMs": 11220,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "with",
+          "startMs": 11445,
+          "endMs": 11620,
+          "sceneId": "02-map"
+        }
+      ]
+    },
+    {
+      "text": "Algeria Libya and Egypt holding the",
+      "startMs": 11632,
+      "endMs": 14070,
+      "words": [
+        {
+          "text": "Algeria",
+          "startMs": 11632,
+          "endMs": 12258,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "Libya",
+          "startMs": 12545,
+          "endMs": 13008,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "and",
+          "startMs": 13120,
+          "endMs": 13232,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "Egypt",
+          "startMs": 13245,
+          "endMs": 13632,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "holding",
+          "startMs": 13645,
+          "endMs": 13970,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "the",
+          "startMs": 13982,
+          "endMs": 14070,
+          "sceneId": "02-map"
+        }
+      ]
+    },
+    {
+      "text": "largest shares At about nine",
+      "startMs": 14082,
+      "endMs": 17108,
+      "words": [
+        {
+          "text": "largest",
+          "startMs": 14082,
+          "endMs": 14508,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "shares",
+          "startMs": 14520,
+          "endMs": 15970,
+          "sceneId": "02-map"
+        },
+        {
+          "text": "At",
+          "startMs": 16320,
+          "endMs": 16482,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "about",
+          "startMs": 16495,
+          "endMs": 16770,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "nine",
+          "startMs": 16782,
+          "endMs": 17108,
+          "sceneId": "03-fact"
+        }
+      ]
+    },
+    {
+      "text": "point two million square kilometres the",
+      "startMs": 17120,
+      "endMs": 19408,
+      "words": [
+        {
+          "text": "point",
+          "startMs": 17120,
+          "endMs": 17420,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "two",
+          "startMs": 17432,
+          "endMs": 17620,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "million",
+          "startMs": 17632,
+          "endMs": 18020,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "square",
+          "startMs": 18032,
+          "endMs": 18358,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "kilometres",
+          "startMs": 18370,
+          "endMs": 19082,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "the",
+          "startMs": 19295,
+          "endMs": 19408,
+          "sceneId": "03-fact"
+        }
+      ]
+    },
+    {
+      "text": "Sahara is the largest hot desert on Earth",
+      "startMs": 19420,
+      "endMs": 21782,
+      "words": [
+        {
+          "text": "Sahara",
+          "startMs": 19420,
+          "endMs": 19970,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "is",
+          "startMs": 19982,
+          "endMs": 20132,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "the",
+          "startMs": 20145,
+          "endMs": 20245,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "largest",
+          "startMs": 20258,
+          "endMs": 20695,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "hot",
+          "startMs": 20708,
+          "endMs": 20958,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "desert",
+          "startMs": 20970,
+          "endMs": 21282,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "on",
+          "startMs": 21295,
+          "endMs": 21432,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "Earth",
+          "startMs": 21445,
+          "endMs": 21782,
+          "sceneId": "03-fact"
+        }
+      ]
+    },
+    {
+      "text": "and the third largest of any kind behind",
+      "startMs": 22082,
+      "endMs": 24495,
+      "words": [
+        {
+          "text": "and",
+          "startMs": 22082,
+          "endMs": 22195,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "the",
+          "startMs": 22208,
+          "endMs": 22308,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "third",
+          "startMs": 22320,
+          "endMs": 22632,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "largest",
+          "startMs": 22645,
+          "endMs": 23108,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "of",
+          "startMs": 23120,
+          "endMs": 23208,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "any",
+          "startMs": 23220,
+          "endMs": 23408,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "kind",
+          "startMs": 23420,
+          "endMs": 23845,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "behind",
+          "startMs": 24070,
+          "endMs": 24495,
+          "sceneId": "03-fact"
+        }
+      ]
+    },
+    {
+      "text": "Antarctica and the Arctic Around",
+      "startMs": 24508,
+      "endMs": 27698,
+      "words": [
+        {
+          "text": "Antarctica",
+          "startMs": 24508,
+          "endMs": 25132,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "and",
+          "startMs": 25245,
+          "endMs": 25370,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "the",
+          "startMs": 25382,
+          "endMs": 25482,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "Arctic",
+          "startMs": 25495,
+          "endMs": 26948,
+          "sceneId": "03-fact"
+        },
+        {
+          "text": "Around",
+          "startMs": 27298,
+          "endMs": 27698,
+          "sceneId": "04-timeline"
+        }
+      ]
+    },
+    {
+      "text": "fourteen and a half thousand years ago the",
+      "startMs": 27710,
+      "endMs": 30136,
+      "words": [
+        {
+          "text": "fourteen",
+          "startMs": 27710,
+          "endMs": 28286,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "and",
+          "startMs": 28298,
+          "endMs": 28398,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "a",
+          "startMs": 28410,
+          "endMs": 28448,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "half",
+          "startMs": 28460,
+          "endMs": 28760,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "thousand",
+          "startMs": 28773,
+          "endMs": 29173,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "years",
+          "startMs": 29186,
+          "endMs": 29436,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "ago",
+          "startMs": 29448,
+          "endMs": 29798,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "the",
+          "startMs": 30036,
+          "endMs": 30136,
+          "sceneId": "04-timeline"
+        }
+      ]
+    },
+    {
+      "text": "climate shifted For thousands of years",
+      "startMs": 30148,
+      "endMs": 33260,
+      "words": [
+        {
+          "text": "climate",
+          "startMs": 30148,
+          "endMs": 30536,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "shifted",
+          "startMs": 30548,
+          "endMs": 31110,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "For",
+          "startMs": 31973,
+          "endMs": 32186,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "thousands",
+          "startMs": 32198,
+          "endMs": 32698,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "of",
+          "startMs": 32710,
+          "endMs": 32773,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "years",
+          "startMs": 32786,
+          "endMs": 33260,
+          "sceneId": "04-timeline"
+        }
+      ]
+    },
+    {
+      "text": "grasses and lakes covered much of the",
+      "startMs": 33386,
+      "endMs": 35236,
+      "words": [
+        {
+          "text": "grasses",
+          "startMs": 33386,
+          "endMs": 33973,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "and",
+          "startMs": 34073,
+          "endMs": 34160,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "lakes",
+          "startMs": 34173,
+          "endMs": 34436,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "covered",
+          "startMs": 34448,
+          "endMs": 34760,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "much",
+          "startMs": 34773,
+          "endMs": 35036,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "of",
+          "startMs": 35048,
+          "endMs": 35148,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "the",
+          "startMs": 35160,
+          "endMs": 35236,
+          "sceneId": "04-timeline"
+        }
+      ]
+    },
+    {
+      "text": "Sahara Then about five thousand",
+      "startMs": 35248,
+      "endMs": 38360,
+      "words": [
+        {
+          "text": "Sahara",
+          "startMs": 35248,
+          "endMs": 35836,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "Then",
+          "startMs": 36698,
+          "endMs": 37098,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "about",
+          "startMs": 37273,
+          "endMs": 37560,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "five",
+          "startMs": 37573,
+          "endMs": 37923,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "thousand",
+          "startMs": 37936,
+          "endMs": 38360,
+          "sceneId": "04-timeline"
+        }
+      ]
+    },
+    {
+      "text": "years ago the rains failed and the sand",
+      "startMs": 38373,
+      "endMs": 40823,
+      "words": [
+        {
+          "text": "years",
+          "startMs": 38373,
+          "endMs": 38623,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "ago",
+          "startMs": 38636,
+          "endMs": 38998,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "the",
+          "startMs": 39248,
+          "endMs": 39360,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "rains",
+          "startMs": 39373,
+          "endMs": 39786,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "failed",
+          "startMs": 39798,
+          "endMs": 40248,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "and",
+          "startMs": 40260,
+          "endMs": 40386,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "the",
+          "startMs": 40398,
+          "endMs": 40473,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "sand",
+          "startMs": 40486,
+          "endMs": 40823,
+          "sceneId": "04-timeline"
+        }
+      ]
+    },
+    {
+      "text": "returned The scale is hard to",
+      "startMs": 40836,
+      "endMs": 43669,
+      "words": [
+        {
+          "text": "returned",
+          "startMs": 40836,
+          "endMs": 42294,
+          "sceneId": "04-timeline"
+        },
+        {
+          "text": "The",
+          "startMs": 42644,
+          "endMs": 42782,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "scale",
+          "startMs": 42794,
+          "endMs": 43206,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "is",
+          "startMs": 43219,
+          "endMs": 43344,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "hard",
+          "startMs": 43356,
+          "endMs": 43582,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "to",
+          "startMs": 43594,
+          "endMs": 43669,
+          "sceneId": "05-stats"
+        }
+      ]
+    },
+    {
+      "text": "picture an area close to the United States",
+      "startMs": 43682,
+      "endMs": 46319,
+      "words": [
+        {
+          "text": "picture",
+          "startMs": 43682,
+          "endMs": 44144,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "an",
+          "startMs": 44419,
+          "endMs": 44569,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "area",
+          "startMs": 44582,
+          "endMs": 44894,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "close",
+          "startMs": 44906,
+          "endMs": 45219,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "to",
+          "startMs": 45232,
+          "endMs": 45319,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "the",
+          "startMs": 45332,
+          "endMs": 45382,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "United",
+          "startMs": 45394,
+          "endMs": 45819,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "States",
+          "startMs": 45832,
+          "endMs": 46319,
+          "sceneId": "05-stats"
+        }
+      ]
+    },
+    {
+      "text": "rainfall under twenty-five millimetres a",
+      "startMs": 46569,
+      "endMs": 48519,
+      "words": [
+        {
+          "text": "rainfall",
+          "startMs": 46569,
+          "endMs": 47119,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "under",
+          "startMs": 47132,
+          "endMs": 47344,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 47356,
+          "endMs": 47944,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "millimetres",
+          "startMs": 47956,
+          "endMs": 48469,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "a",
+          "startMs": 48482,
+          "endMs": 48519,
+          "sceneId": "05-stats"
+        }
+      ]
+    },
+    {
+      "text": "year and a population density below one",
+      "startMs": 48532,
+      "endMs": 51044,
+      "words": [
+        {
+          "text": "year",
+          "startMs": 48532,
+          "endMs": 48894,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "and",
+          "startMs": 49169,
+          "endMs": 49269,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "a",
+          "startMs": 49282,
+          "endMs": 49332,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "population",
+          "startMs": 49344,
+          "endMs": 50006,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "density",
+          "startMs": 50019,
+          "endMs": 50432,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "below",
+          "startMs": 50444,
+          "endMs": 50806,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "one",
+          "startMs": 50819,
+          "endMs": 51044,
+          "sceneId": "05-stats"
+        }
+      ]
+    },
+    {
+      "text": "person per square kilometre Put it",
+      "startMs": 51056,
+      "endMs": 54017,
+      "words": [
+        {
+          "text": "person",
+          "startMs": 51056,
+          "endMs": 51419,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "per",
+          "startMs": 51432,
+          "endMs": 51582,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "square",
+          "startMs": 51594,
+          "endMs": 51932,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "kilometre",
+          "startMs": 51944,
+          "endMs": 53392,
+          "sceneId": "05-stats"
+        },
+        {
+          "text": "Put",
+          "startMs": 53742,
+          "endMs": 53904,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "it",
+          "startMs": 53917,
+          "endMs": 54017,
+          "sceneId": "06-comparison"
+        }
+      ]
+    },
+    {
+      "text": "beside the United States nine point two",
+      "startMs": 54030,
+      "endMs": 56580,
+      "words": [
+        {
+          "text": "beside",
+          "startMs": 54030,
+          "endMs": 54442,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "the",
+          "startMs": 54454,
+          "endMs": 54492,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "United",
+          "startMs": 54504,
+          "endMs": 54917,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "States",
+          "startMs": 54930,
+          "endMs": 55430,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "nine",
+          "startMs": 55742,
+          "endMs": 56067,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "point",
+          "startMs": 56080,
+          "endMs": 56367,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "two",
+          "startMs": 56380,
+          "endMs": 56580,
+          "sceneId": "06-comparison"
+        }
+      ]
+    },
+    {
+      "text": "million square kilometres against nine",
+      "startMs": 56592,
+      "endMs": 58617,
+      "words": [
+        {
+          "text": "million",
+          "startMs": 56592,
+          "endMs": 56980,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "square",
+          "startMs": 56992,
+          "endMs": 57330,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "kilometres",
+          "startMs": 57342,
+          "endMs": 57930,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "against",
+          "startMs": 57942,
+          "endMs": 58317,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "nine",
+          "startMs": 58330,
+          "endMs": 58617,
+          "sceneId": "06-comparison"
+        }
+      ]
+    },
+    {
+      "text": "point eight A single desert almost",
+      "startMs": 58630,
+      "endMs": 61730,
+      "words": [
+        {
+          "text": "point",
+          "startMs": 58630,
+          "endMs": 58930,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "eight",
+          "startMs": 58942,
+          "endMs": 59254,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "A",
+          "startMs": 60117,
+          "endMs": 60230,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "single",
+          "startMs": 60242,
+          "endMs": 60642,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "desert",
+          "startMs": 60654,
+          "endMs": 61092,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "almost",
+          "startMs": 61330,
+          "endMs": 61730,
+          "sceneId": "06-comparison"
+        }
+      ]
+    },
+    {
+      "text": "the size of a superpower Only the",
+      "startMs": 61742,
+      "endMs": 64942,
+      "words": [
+        {
+          "text": "the",
+          "startMs": 61742,
+          "endMs": 61842,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "size",
+          "startMs": 61854,
+          "endMs": 62267,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "of",
+          "startMs": 62280,
+          "endMs": 62330,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "a",
+          "startMs": 62342,
+          "endMs": 62417,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "superpower",
+          "startMs": 62430,
+          "endMs": 64130,
+          "sceneId": "06-comparison"
+        },
+        {
+          "text": "Only",
+          "startMs": 64480,
+          "endMs": 64805,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "the",
+          "startMs": 64818,
+          "endMs": 64942,
+          "sceneId": "07-ranking"
+        }
+      ]
+    },
+    {
+      "text": "polar deserts are larger Antarctica and",
+      "startMs": 64955,
+      "endMs": 68118,
+      "words": [
+        {
+          "text": "polar",
+          "startMs": 64955,
+          "endMs": 65318,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "deserts",
+          "startMs": 65330,
+          "endMs": 65730,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "are",
+          "startMs": 65742,
+          "endMs": 65880,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "larger",
+          "startMs": 65892,
+          "endMs": 66455,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "Antarctica",
+          "startMs": 67318,
+          "endMs": 68005,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "and",
+          "startMs": 68018,
+          "endMs": 68118,
+          "sceneId": "07-ranking"
+        }
+      ]
+    },
+    {
+      "text": "the Arctic outrank the Sahara the Arabian",
+      "startMs": 68130,
+      "endMs": 70618,
+      "words": [
+        {
+          "text": "the",
+          "startMs": 68130,
+          "endMs": 68230,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "Arctic",
+          "startMs": 68242,
+          "endMs": 68630,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "outrank",
+          "startMs": 68642,
+          "endMs": 69042,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "the",
+          "startMs": 69055,
+          "endMs": 69142,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "Sahara",
+          "startMs": 69155,
+          "endMs": 69668,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "the",
+          "startMs": 69980,
+          "endMs": 70055,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "Arabian",
+          "startMs": 70068,
+          "endMs": 70618,
+          "sceneId": "07-ranking"
+        }
+      ]
+    },
+    {
+      "text": "and Gobi deserts are less than a third of",
+      "startMs": 70630,
+      "endMs": 72568,
+      "words": [
+        {
+          "text": "and",
+          "startMs": 70630,
+          "endMs": 70730,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "Gobi",
+          "startMs": 70742,
+          "endMs": 71068,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "deserts",
+          "startMs": 71080,
+          "endMs": 71492,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "are",
+          "startMs": 71505,
+          "endMs": 71642,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "less",
+          "startMs": 71655,
+          "endMs": 71918,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "than",
+          "startMs": 71930,
+          "endMs": 72068,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "a",
+          "startMs": 72080,
+          "endMs": 72130,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "third",
+          "startMs": 72142,
+          "endMs": 72480,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "of",
+          "startMs": 72492,
+          "endMs": 72568,
+          "sceneId": "07-ranking"
+        }
+      ]
+    },
+    {
+      "text": "its size The Sahara is the",
+      "startMs": 72580,
+      "endMs": 75496,
+      "words": [
+        {
+          "text": "its",
+          "startMs": 72580,
+          "endMs": 72742,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "size",
+          "startMs": 72755,
+          "endMs": 74196,
+          "sceneId": "07-ranking"
+        },
+        {
+          "text": "The",
+          "startMs": 74546,
+          "endMs": 74696,
+          "sceneId": "08-quote"
+        },
+        {
+          "text": "Sahara",
+          "startMs": 74708,
+          "endMs": 75234,
+          "sceneId": "08-quote"
+        },
+        {
+          "text": "is",
+          "startMs": 75246,
+          "endMs": 75384,
+          "sceneId": "08-quote"
+        },
+        {
+          "text": "the",
+          "startMs": 75396,
+          "endMs": 75496,
+          "sceneId": "08-quote"
+        }
+      ]
+    },
+    {
+      "text": "largest hot desert in the world The",
+      "startMs": 75508,
+      "endMs": 78594,
+      "words": [
+        {
+          "text": "largest",
+          "startMs": 75508,
+          "endMs": 75946,
+          "sceneId": "08-quote"
+        },
+        {
+          "text": "hot",
+          "startMs": 75958,
+          "endMs": 76196,
+          "sceneId": "08-quote"
+        },
+        {
+          "text": "desert",
+          "startMs": 76208,
+          "endMs": 76558,
+          "sceneId": "08-quote"
+        },
+        {
+          "text": "in",
+          "startMs": 76571,
+          "endMs": 76646,
+          "sceneId": "08-quote"
+        },
+        {
+          "text": "the",
+          "startMs": 76658,
+          "endMs": 76734,
+          "sceneId": "08-quote"
+        },
+        {
+          "text": "world",
+          "startMs": 76746,
+          "endMs": 78094,
+          "sceneId": "08-quote"
+        },
+        {
+          "text": "The",
+          "startMs": 78444,
+          "endMs": 78594,
+          "sceneId": "09-outro"
+        }
+      ]
+    },
+    {
+      "text": "Sahara is a record of a changing planet",
+      "startMs": 78606,
+      "endMs": 80844,
+      "words": [
+        {
+          "text": "Sahara",
+          "startMs": 78606,
+          "endMs": 79182,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "is",
+          "startMs": 79194,
+          "endMs": 79332,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "a",
+          "startMs": 79344,
+          "endMs": 79419,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "record",
+          "startMs": 79432,
+          "endMs": 79806,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "of",
+          "startMs": 79819,
+          "endMs": 79882,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "a",
+          "startMs": 79894,
+          "endMs": 79956,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "changing",
+          "startMs": 79969,
+          "endMs": 80419,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "planet",
+          "startMs": 80432,
+          "endMs": 80844,
+          "sceneId": "09-outro"
+        }
+      ]
+    },
+    {
+      "text": "written in sand Follow for one clear",
+      "startMs": 81106,
+      "endMs": 84194,
+      "words": [
+        {
+          "text": "written",
+          "startMs": 81106,
+          "endMs": 81382,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "in",
+          "startMs": 81394,
+          "endMs": 81532,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "sand",
+          "startMs": 81544,
+          "endMs": 82106,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "Follow",
+          "startMs": 82969,
+          "endMs": 83419,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "for",
+          "startMs": 83432,
+          "endMs": 83619,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "one",
+          "startMs": 83632,
+          "endMs": 83882,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "clear",
+          "startMs": 83894,
+          "endMs": 84194,
+          "sceneId": "09-outro"
+        }
+      ]
+    },
+    {
+      "text": "story every day",
+      "startMs": 84206,
+      "endMs": 86480,
+      "words": [
+        {
+          "text": "story",
+          "startMs": 84206,
+          "endMs": 84706,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "every",
+          "startMs": 84906,
+          "endMs": 85219,
+          "sceneId": "09-outro"
+        },
+        {
+          "text": "day",
+          "startMs": 85232,
+          "endMs": 86480,
+          "sceneId": "09-outro"
+        }
+      ]
+    }
+  ]
+}

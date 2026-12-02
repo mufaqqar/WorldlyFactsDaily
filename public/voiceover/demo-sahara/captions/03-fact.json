@@ -1,0 +1,333 @@
+{
+  "language": "en",
+  "durationMs": 10728,
+  "words": [
+    {
+      "text": "At",
+      "startMs": 100,
+      "endMs": 262
+    },
+    {
+      "text": "about",
+      "startMs": 275,
+      "endMs": 550
+    },
+    {
+      "text": "nine",
+      "startMs": 562,
+      "endMs": 888
+    },
+    {
+      "text": "point",
+      "startMs": 900,
+      "endMs": 1200
+    },
+    {
+      "text": "two",
+      "startMs": 1212,
+      "endMs": 1400
+    },
+    {
+      "text": "million",
+      "startMs": 1412,
+      "endMs": 1800
+    },
+    {
+      "text": "square",
+      "startMs": 1812,
+      "endMs": 2138
+    },
+    {
+      "text": "kilometres",
+      "startMs": 2150,
+      "endMs": 2862
+    },
+    {
+      "text": "the",
+      "startMs": 3075,
+      "endMs": 3188
+    },
+    {
+      "text": "Sahara",
+      "startMs": 3200,
+      "endMs": 3750
+    },
+    {
+      "text": "is",
+      "startMs": 3762,
+      "endMs": 3912
+    },
+    {
+      "text": "the",
+      "startMs": 3925,
+      "endMs": 4025
+    },
+    {
+      "text": "largest",
+      "startMs": 4038,
+      "endMs": 4475
+    },
+    {
+      "text": "hot",
+      "startMs": 4488,
+      "endMs": 4738
+    },
+    {
+      "text": "desert",
+      "startMs": 4750,
+      "endMs": 5062
+    },
+    {
+      "text": "on",
+      "startMs": 5075,
+      "endMs": 5212
+    },
+    {
+      "text": "Earth",
+      "startMs": 5225,
+      "endMs": 5562
+    },
+    {
+      "text": "and",
+      "startMs": 5862,
+      "endMs": 5975
+    },
+    {
+      "text": "the",
+      "startMs": 5988,
+      "endMs": 6088
+    },
+    {
+      "text": "third",
+      "startMs": 6100,
+      "endMs": 6412
+    },
+    {
+      "text": "largest",
+      "startMs": 6425,
+      "endMs": 6888
+    },
+    {
+      "text": "of",
+      "startMs": 6900,
+      "endMs": 6988
+    },
+    {
+      "text": "any",
+      "startMs": 7000,
+      "endMs": 7188
+    },
+    {
+      "text": "kind",
+      "startMs": 7200,
+      "endMs": 7625
+    },
+    {
+      "text": "behind",
+      "startMs": 7850,
+      "endMs": 8275
+    },
+    {
+      "text": "Antarctica",
+      "startMs": 8288,
+      "endMs": 8912
+    },
+    {
+      "text": "and",
+      "startMs": 9025,
+      "endMs": 9150
+    },
+    {
+      "text": "the",
+      "startMs": 9162,
+      "endMs": 9262
+    },
+    {
+      "text": "Arctic",
+      "startMs": 9275,
+      "endMs": 10728
+    }
+  ],
+  "cues": [
+    {
+      "text": "At about nine point two million square",
+      "startMs": 100,
+      "endMs": 2138,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 100,
+          "endMs": 262
+        },
+        {
+          "text": "about",
+          "startMs": 275,
+          "endMs": 550
+        },
+        {
+          "text": "nine",
+          "startMs": 562,
+          "endMs": 888
+        },
+        {
+          "text": "point",
+          "startMs": 900,
+          "endMs": 1200
+        },
+        {
+          "text": "two",
+          "startMs": 1212,
+          "endMs": 1400
+        },
+        {
+          "text": "million",
+          "startMs": 1412,
+          "endMs": 1800
+        },
+        {
+          "text": "square",
+          "startMs": 1812,
+          "endMs": 2138
+        }
+      ]
+    },
+    {
+      "text": "kilometres the Sahara is the largest hot",
+      "startMs": 2150,
+      "endMs": 4738,
+      "words": [
+        {
+          "text": "kilometres",
+          "startMs": 2150,
+          "endMs": 2862
+        },
+        {
+          "text": "the",
+          "startMs": 3075,
+          "endMs": 3188
+        },
+        {
+          "text": "Sahara",
+          "startMs": 3200,
+          "endMs": 3750
+        },
+        {
+          "text": "is",
+          "startMs": 3762,
+          "endMs": 3912
+        },
+        {
+          "text": "the",
+          "startMs": 3925,
+          "endMs": 4025
+        },
+        {
+          "text": "largest",
+          "startMs": 4038,
+          "endMs": 4475
+        },
+        {
+          "text": "hot",
+          "startMs": 4488,
+          "endMs": 4738
+        }
+      ]
+    },
+    {
+      "text": "desert on Earth and the third largest of",
+      "startMs": 4750,
+      "endMs": 6988,
+      "words": [
+        {
+          "text": "desert",
+          "startMs": 4750,
+          "endMs": 5062
+        },
+        {
+          "text": "on",
+          "startMs": 5075,
+          "endMs": 5212
+        },
+        {
+          "text": "Earth",
+          "startMs": 5225,
+          "endMs": 5562
+        },
+        {
+          "text": "and",
+          "startMs": 5862,
+          "endMs": 5975
+        },
+        {
+          "text": "the",
+          "startMs": 5988,
+          "endMs": 6088
+        },
+        {
+          "text": "third",
+          "startMs": 6100,
+          "endMs": 6412
+        },
+        {
+          "text": "largest",
+          "startMs": 6425,
+          "endMs": 6888
+        },
+        {
+          "text": "of",
+          "startMs": 6900,
+          "endMs": 6988
+        }
+      ]
+    },
+    {
+      "text": "any kind behind Antarctica and the",
+      "startMs": 7000,
+      "endMs": 9262,
+      "words": [
+        {
+          "text": "any",
+          "startMs": 7000,
+          "endMs": 7188
+        },
+        {
+          "text": "kind",
+          "startMs": 7200,
+          "endMs": 7625
+        },
+        {
+          "text": "behind",
+          "startMs": 7850,
+          "endMs": 8275
+        },
+        {
+          "text": "Antarctica",
+          "startMs": 8288,
+          "endMs": 8912
+        },
+        {
+          "text": "and",
+          "startMs": 9025,
+          "endMs": 9150
+        },
+        {
+          "text": "the",
+          "startMs": 9162,
+          "endMs": 9262
+        }
+      ]
+    },
+    {
+      "text": "Arctic",
+      "startMs": 9275,
+      "endMs": 10728,
+      "words": [
+        {
+          "text": "Arctic",
+          "startMs": 9275,
+          "endMs": 10728
+        }
+      ]
+    }
+  ]
+}

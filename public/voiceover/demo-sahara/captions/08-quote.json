@@ -1,0 +1,122 @@
+{
+  "language": "en",
+  "durationMs": 3648,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 100,
+      "endMs": 250
+    },
+    {
+      "text": "Sahara",
+      "startMs": 262,
+      "endMs": 788
+    },
+    {
+      "text": "is",
+      "startMs": 800,
+      "endMs": 938
+    },
+    {
+      "text": "the",
+      "startMs": 950,
+      "endMs": 1050
+    },
+    {
+      "text": "largest",
+      "startMs": 1062,
+      "endMs": 1500
+    },
+    {
+      "text": "hot",
+      "startMs": 1512,
+      "endMs": 1750
+    },
+    {
+      "text": "desert",
+      "startMs": 1762,
+      "endMs": 2112
+    },
+    {
+      "text": "in",
+      "startMs": 2125,
+      "endMs": 2200
+    },
+    {
+      "text": "the",
+      "startMs": 2212,
+      "endMs": 2288
+    },
+    {
+      "text": "world",
+      "startMs": 2300,
+      "endMs": 3648
+    }
+  ],
+  "cues": [
+    {
+      "text": "The Sahara is the largest hot desert in",
+      "startMs": 100,
+      "endMs": 2200,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 100,
+          "endMs": 250
+        },
+        {
+          "text": "Sahara",
+          "startMs": 262,
+          "endMs": 788
+        },
+        {
+          "text": "is",
+          "startMs": 800,
+          "endMs": 938
+        },
+        {
+          "text": "the",
+          "startMs": 950,
+          "endMs": 1050
+        },
+        {
+          "text": "largest",
+          "startMs": 1062,
+          "endMs": 1500
+        },
+        {
+          "text": "hot",
+          "startMs": 1512,
+          "endMs": 1750
+        },
+        {
+          "text": "desert",
+          "startMs": 1762,
+          "endMs": 2112
+        },
+        {
+          "text": "in",
+          "startMs": 2125,
+          "endMs": 2200
+        }
+      ]
+    },
+    {
+      "text": "the world",
+      "startMs": 2212,
+      "endMs": 3648,
+      "words": [
+        {
+          "text": "the",
+          "startMs": 2212,
+          "endMs": 2288
+        },
+        {
+          "text": "world",
+          "startMs": 2300,
+          "endMs": 3648
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "demo-sahara",
+  "aspect": "vertical",
+  "note": "Demo storyboard for the generic documentary template. Not a queued publication.",
+  "visual_language": {
+    "palette": "obsidian / parchment / amber",
+    "motion": "slow push-ins, map camera move, one idea per scene",
+    "captions": true
+  },
+  "scenes": [
+    { "id": "01-intro", "intent": "Hook with a counterintuitive claim.", "shot": "Full-bleed archival texture, kinetic title", "assets": [], "transition": "fade" },
+    { "id": "02-map", "intent": "Establish the geographic scale.", "shot": "Animated Natural Earth map with country markers", "assets": [], "transition": "cut" },
+    { "id": "03-fact", "intent": "State the core ranking fact.", "shot": "Stat cards over a warm gradient", "assets": [], "transition": "cut" },
+    { "id": "04-timeline", "intent": "Show the climate transition.", "shot": "Vertical timeline with staggered reveals", "assets": [], "transition": "cut" },
+    { "id": "05-stats", "intent": "Make the scale concrete.", "shot": "Count-up stat grid", "assets": [], "transition": "cut" },
+    { "id": "06-comparison", "intent": "Anchor the size to a familiar country.", "shot": "Split comparison with ratio bars", "assets": [], "transition": "cut" },
+    { "id": "07-ranking", "intent": "Place the Sahara in the global ranking.", "shot": "Animated ranking bars", "assets": [], "transition": "cut" },
+    { "id": "08-quote", "intent": "Pause on one clean line.", "shot": "Typographic quote scene", "assets": [], "transition": "cut" },
+    { "id": "09-outro", "intent": "Pay off and ask for the follow.", "shot": "Centered outro with sources", "assets": [], "transition": "fade" }
+  ]
+}

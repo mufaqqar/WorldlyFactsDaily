@@ -1,0 +1,35 @@
+{
+  "narrationRate": 1.28,
+  "fps": 30,
+  "durations": {
+    "01-intro": 27.192,
+    "10-norway": 18.192,
+    "09-sweden": 12.6,
+    "08-united-states": 12.36,
+    "07-israel": 11.88,
+    "06-united-kingdom": 12.192,
+    "05-luxembourg": 15.432,
+    "04-australia": 11.04,
+    "03-south-korea": 12.648,
+    "02-ireland": 14.832,
+    "01-canada": 16.464,
+    "12-outro": 19.392
+  },
+  "sceneFrames": [
+    644,
+    433,
+    302,
+    296,
+    285,
+    292,
+    368,
+    265,
+    303,
+    354,
+    392,
+    461
+  ],
+  "engines": {
+    "Google TTS": 12
+  }
+}

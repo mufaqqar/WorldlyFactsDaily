@@ -1,0 +1,35 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "orchestrator": {
+      "color": "#e8b44a"
+    },
+    "research": {
+      "color": "#4a9de8"
+    },
+    "fact-checker": {
+      "color": "#e85d4a"
+    },
+    "scriptwriter": {
+      "color": "#c44ae8"
+    },
+    "voice-director": {
+      "color": "#4ae8a8"
+    },
+    "visual-researcher": {
+      "color": "#4ad6e8"
+    },
+    "motion-designer": {
+      "color": "#e8c44a"
+    },
+    "audio-engineer": {
+      "color": "#8ae84a"
+    },
+    "video-qa": {
+      "color": "#e84a7a"
+    },
+    "seo-specialist": {
+      "color": "#4a6ae8"
+    }
+  }
+}

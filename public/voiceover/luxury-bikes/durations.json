@@ -1,0 +1,16 @@
+{
+  "01-intro": { "seconds": 16.992, "frames": 462 },
+  "10-indian-challenger-dark-horse": { "seconds": 12.648, "frames": 345 },
+  "09-honda-gold-wing-tour": { "seconds": 11.568, "frames": 316 },
+  "08-bmw-m-1000-xr": { "seconds": 10.848, "frames": 297 },
+  "07-indian-pursuit-dark-horse": { "seconds": 11.088, "frames": 303 },
+  "06-bmw-m-1000-rr": { "seconds": 11.328, "frames": 310 },
+  "05-harley-davidson-cvo-road-glide": { "seconds": 12.456, "frames": 340 },
+  "04-indian-roadmaster-elite": { "seconds": 11.688, "frames": 320 },
+  "03-kawasaki-ninja-h2r": { "seconds": 11.088, "frames": 303 },
+  "02-ducati-panigale-v4-r": { "seconds": 14.376, "frames": 392 },
+  "01-ducati-superleggera-v4": { "seconds": 19.152, "frames": 519 },
+  "12-outro": { "seconds": 6.528, "frames": 181 },
+  "_note": "Scene frames include 0.2s padding and narration playbackRate 1.12.",
+  "_totalFrames": 4088
+}
